@@ -1,0 +1,34 @@
+[
+  {
+    "id": "indicadores",
+    "label": "Indicadores"
+  },
+  {
+    "id": "infraestrutura",
+    "label": "Infraestrutura"
+  },
+  {
+    "id": "instrumentos",
+    "label": "Instrumentos"
+  },
+  {
+    "id": "participantes",
+    "label": "Participantes"
+  },
+  {
+    "id": "reguladores-e-normas",
+    "label": "Reguladores e normas"
+  },
+  {
+    "id": "segmentos",
+    "label": "Segmentos"
+  },
+  {
+    "id": "sistemas",
+    "label": "Sistemas"
+  },
+  {
+    "id": "tributos-e-contabilidade",
+    "label": "Tributos e contabilidade"
+  }
+]

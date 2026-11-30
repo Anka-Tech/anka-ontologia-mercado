@@ -1,0 +1,627 @@
+[
+  {
+    "description": "O organismo que certifica é acreditado pelo acreditador apontado no alvo.",
+    "domain": [
+      "reguladores-e-normas",
+      "participantes"
+    ],
+    "family": "Regulação",
+    "inverse": "acredita",
+    "name": "acreditado_por",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O alvo administra o instrumento e responde pelo número oficial, como a cota e a prestação de contas. Gestão é outro papel, gerido_por.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "administra",
+    "name": "administrado_por",
+    "range": [
+      "participantes",
+      "segmentos"
+    ]
+  },
+  {
+    "description": "A norma muda parte do texto do alvo, que segue vigente. Revogação por inteiro é revoga.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "alterada_por",
+    "name": "altera",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O item segue o código e a fiscalização de uma entidade privada de autorregulação, o alvo, que pode ser um participante, como a associação do segmento. Não é regulação estatal.",
+    "domain": [
+      "participantes",
+      "segmentos",
+      "instrumentos",
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "autorregula",
+    "name": "autorregulado_por",
+    "range": [
+      "reguladores-e-normas",
+      "participantes"
+    ]
+  },
+  {
+    "description": "O alvo, de outro esquema, é mais amplo que o item. Entre esquemas, a hierarquia entra como mapeamento, não como broader.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "narrowMatch",
+    "name": "broadMatch",
+    "range": "any"
+  },
+  {
+    "description": "O alvo é mais amplo que o item, dentro do mesmo esquema. Entre esquemas, o par entra como broadMatch.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "narrower",
+    "name": "broader",
+    "range": "any"
+  },
+  {
+    "description": "O número do item é calculado a partir do alvo, que entra na fórmula ou na base de cálculo.",
+    "domain": [
+      "indicadores",
+      "tributos-e-contabilidade"
+    ],
+    "family": "Números",
+    "inverse": "entra_no_calculo_de",
+    "name": "calculado_de",
+    "range": "any"
+  },
+  {
+    "description": "A norma admite certificação de conformidade, concedida pelo tipo de organismo apontado no alvo.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "certifica",
+    "name": "certificavel_por",
+    "range": [
+      "reguladores-e-normas",
+      "participantes"
+    ]
+  },
+  {
+    "description": "O conceito e o termo externo do alvo são parecidos o bastante para serem usados um pelo outro em algumas aplicações de busca.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "closeMatch",
+    "name": "closeMatch",
+    "range": "any"
+  },
+  {
+    "description": "O item é parte do alvo: relação de parte e todo, não de tipo e subtipo. No SKOS, broader partitivo do iso-thes.",
+    "domain": "any",
+    "family": "Estrutura",
+    "inverse": "composto_de",
+    "name": "compoe",
+    "range": "any"
+  },
+  {
+    "description": "O item é contabilizado pela norma ou pelo plano contábil do alvo, como a provisão e o patrimônio líquido.",
+    "domain": [
+      "instrumentos",
+      "tributos-e-contabilidade"
+    ],
+    "family": "Tributos e contabilidade",
+    "inverse": "contabiliza",
+    "name": "contabilizado_por",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O participante contrata o prestador do alvo, ou o serviço de um segmento ou de uma infraestrutura. O vínculo de um fundo específico com o prestador, com data, é dado do produto e fica fora.",
+    "domain": [
+      "participantes"
+    ],
+    "family": "Entre participantes",
+    "inverse": "contratado_por",
+    "name": "contrata",
+    "range": [
+      "participantes",
+      "segmentos",
+      "infraestrutura"
+    ]
+  },
+  {
+    "description": "O alvo guarda o ativo do instrumento, o lugar onde ele fica custodiado.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "custodia",
+    "name": "custodiado_por",
+    "range": [
+      "participantes",
+      "infraestrutura"
+    ]
+  },
+  {
+    "description": "A norma é a fonte da definição do conceito apontado no alvo (vocabulário, termos e definições).",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "definido_por",
+    "name": "define",
+    "range": "any"
+  },
+  {
+    "description": "O documento descreve o conceito do alvo. O documento fica fora dos esquemas e se liga ao conceito por esta relação.",
+    "domain": [
+      "documento"
+    ],
+    "family": "Documento",
+    "inverse": "descrito_por",
+    "name": "descreve",
+    "range": [
+      "segmentos",
+      "instrumentos",
+      "participantes",
+      "reguladores-e-normas",
+      "infraestrutura",
+      "indicadores",
+      "tributos-e-contabilidade",
+      "sistemas"
+    ]
+  },
+  {
+    "description": "O alvo é o canal que vende o instrumento ao investidor, sem ser o emissor.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "distribui",
+    "name": "distribuido_por",
+    "range": [
+      "participantes",
+      "segmentos"
+    ]
+  },
+  {
+    "description": "O alvo é a fonte oficial que divulga o número do indicador.",
+    "domain": [
+      "indicadores"
+    ],
+    "family": "Números",
+    "inverse": "divulga",
+    "name": "divulgado_por",
+    "range": [
+      "participantes",
+      "reguladores-e-normas",
+      "infraestrutura"
+    ]
+  },
+  {
+    "description": "O item é um caso individual do tipo apontado no alvo (uma entidade, não um subtipo). No SKOS, broader instancial do iso-thes.",
+    "domain": "any",
+    "family": "Estrutura",
+    "inverse": "tem_instancia",
+    "name": "e_instancia_de",
+    "range": "any"
+  },
+  {
+    "description": "O alvo é o órgão que editou a norma. Vale só para norma, e a ficha da norma deve trazer o órgão emissor.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "edita",
+    "name": "editada_por",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O alvo emite o instrumento e responde pelo risco do papel.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "emite",
+    "name": "emitido_por",
+    "range": [
+      "participantes",
+      "segmentos"
+    ]
+  },
+  {
+    "description": "A administradora entrega o dado pelo canal ou sistema do alvo.",
+    "domain": [
+      "participantes"
+    ],
+    "family": "Dados",
+    "inverse": "canal_de",
+    "name": "entrega_dado_por",
+    "range": [
+      "sistemas"
+    ]
+  },
+  {
+    "description": "O alvo mantém o registro de titularidade do instrumento, a lista de quem detém cada cota ou ação.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "escritura",
+    "name": "escriturado_por",
+    "range": [
+      "participantes"
+    ]
+  },
+  {
+    "description": "O conceito e o termo externo do alvo podem ser usados um pelo outro, com alta confiança, em qualquer aplicação de busca.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "exactMatch",
+    "name": "exactMatch",
+    "range": "any"
+  },
+  {
+    "description": "A instituição exerce o papel do alvo (gestora, controladora de ativos), pelo cadastro da CVM.",
+    "domain": [
+      "participantes"
+    ],
+    "family": "Entre participantes",
+    "inverse": "papel_exercido_por",
+    "name": "exerce_papel",
+    "range": [
+      "participantes"
+    ]
+  },
+  {
+    "description": "A norma ou o órgão impõe ao alvo uma obrigação, um documento, um requisito ou a provisão de um indicador. Menção sem obrigação não entra.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "exigido_por",
+    "name": "exige",
+    "range": [
+      "reguladores-e-normas",
+      "tributos-e-contabilidade",
+      "instrumentos",
+      "infraestrutura",
+      "indicadores"
+    ]
+  },
+  {
+    "description": "O alvo é o fabricante ou o provedor do sistema.",
+    "domain": [
+      "sistemas"
+    ],
+    "family": "Sistemas",
+    "inverse": "fornece",
+    "name": "fornecido_por",
+    "range": [
+      "participantes",
+      "infraestrutura",
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O alvo garante o instrumento, como o FGC cobre depósitos e letras até o limite.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "garante",
+    "name": "garantido_por",
+    "range": [
+      "participantes"
+    ]
+  },
+  {
+    "description": "O alvo decide os investimentos do instrumento. Administração é outro papel, administrado_por.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "gere",
+    "name": "gerido_por",
+    "range": [
+      "participantes",
+      "segmentos"
+    ]
+  },
+  {
+    "description": "O rendimento do instrumento segue o indicador do alvo, por contrato. Meta de gestão não é indexação, é tem_benchmark.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Lastro e referência",
+    "inverse": "indexa",
+    "name": "indexado_a",
+    "range": [
+      "indicadores"
+    ]
+  },
+  {
+    "description": "O instrumento fica isento do tributo do alvo. A condição da isenção, como o tipo de investidor, fica no texto.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Tributos e contabilidade",
+    "inverse": "isenta",
+    "name": "isento_de",
+    "range": [
+      "tributos-e-contabilidade"
+    ]
+  },
+  {
+    "description": "O risco e o fluxo do instrumento vêm do ativo que o lastreia, o alvo.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Lastro e referência",
+    "inverse": "lastreia",
+    "name": "lastreado_em",
+    "range": [
+      "instrumentos"
+    ]
+  },
+  {
+    "description": "O dinheiro do item troca de mão de fato no sistema do alvo, onde acontece a liquidação.",
+    "domain": [
+      "instrumentos",
+      "infraestrutura"
+    ],
+    "family": "Infraestrutura",
+    "inverse": "liquida",
+    "name": "liquidado_em",
+    "range": [
+      "infraestrutura"
+    ]
+  },
+  {
+    "description": "Os dois termos se parecem e não são o mesmo; trocar um pelo outro custa caro. Vale nos dois sentidos.",
+    "domain": "any",
+    "family": "Léxica",
+    "inverse": "nao_confundir_com",
+    "name": "nao_confundir_com",
+    "range": "any"
+  },
+  {
+    "description": "O alvo é mais específico que o item, dentro do mesmo esquema.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "broader",
+    "name": "narrower",
+    "range": "any"
+  },
+  {
+    "description": "O instrumento é negociado no ambiente do alvo, em bolsa ou em balcão.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Infraestrutura",
+    "inverse": "negocia",
+    "name": "negociado_em",
+    "range": [
+      "infraestrutura"
+    ]
+  },
+  {
+    "description": "O participante ou o segmento atua com o instrumento. Só vale quando o papel exato não é conhecido; com o papel conhecido, use o específico.",
+    "domain": [
+      "participantes",
+      "segmentos"
+    ],
+    "family": "Papéis",
+    "inverse": "operado_por",
+    "name": "opera",
+    "range": [
+      "instrumentos"
+    ]
+  },
+  {
+    "description": "A norma de diretriz orienta a aplicação da norma de requisito apontada no alvo.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "orientada_por",
+    "name": "orienta",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O alvo origina o crédito ou o recebível do instrumento, o início da cadeia (originador, cedente).",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Papéis",
+    "inverse": "origina",
+    "name": "originado_por",
+    "range": [
+      "participantes",
+      "segmentos"
+    ]
+  },
+  {
+    "description": "A instituição pertence ao grupo ou conglomerado do alvo, com fonte do vínculo societário.",
+    "domain": [
+      "participantes"
+    ],
+    "family": "Entre participantes",
+    "inverse": "reune",
+    "name": "pertence_ao_grupo",
+    "range": [
+      "participantes"
+    ]
+  },
+  {
+    "description": "O alvo é o critério que dá preço ao instrumento, como a marcação a mercado; critérios diferentes dão patrimônio líquido diferente.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Números",
+    "inverse": "precifica",
+    "name": "precificado_por",
+    "range": [
+      "tributos-e-contabilidade"
+    ]
+  },
+  {
+    "description": "O instrumento tem registro obrigatório na infraestrutura do alvo, como a registradora de recebíveis.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Infraestrutura",
+    "inverse": "registra",
+    "name": "registrado_em",
+    "range": [
+      "infraestrutura"
+    ]
+  },
+  {
+    "description": "O que o item faz ou vende, ou o conceito de regulação, está sujeito à norma apontada no alvo. Quem fiscaliza o cumprimento é outra relação, supervisionado_por.",
+    "domain": [
+      "instrumentos",
+      "participantes",
+      "infraestrutura",
+      "segmentos",
+      "tributos-e-contabilidade",
+      "indicadores",
+      "sistemas",
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "aplica_se_a",
+    "name": "regulado_por",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "Ligação associativa entre dois conceitos, sem hierarquia, que nenhuma relação tipada do catálogo descreve. Vale nos dois sentidos.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "related",
+    "name": "related",
+    "range": "any"
+  },
+  {
+    "description": "Ligação associativa, sem hierarquia, entre o conceito e um termo ou conceito de outro esquema, como o de um vocabulário externo.",
+    "domain": "any",
+    "family": "Núcleo do SKOS e mapeamentos",
+    "inverse": "relatedMatch",
+    "name": "relatedMatch",
+    "range": "any"
+  },
+  {
+    "description": "A norma retira do alvo a vigência, por inteiro. Mudança de parte do texto, com o alvo ainda vigente, é altera.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "revogada_por",
+    "name": "revoga",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O item toma o lugar do alvo: nome antigo, edição anterior. O alvo ainda aparece em dado e código; a data fica no texto.",
+    "domain": "any",
+    "family": "Léxica",
+    "inverse": "substituido_por",
+    "name": "substitui",
+    "range": "any"
+  },
+  {
+    "description": "O órgão apontado no alvo fiscaliza o participante, a infraestrutura ou o segmento. A norma que ele cumpre é regulado_por.",
+    "domain": [
+      "participantes",
+      "infraestrutura",
+      "segmentos"
+    ],
+    "family": "Regulação",
+    "inverse": "supervisiona",
+    "name": "supervisionado_por",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
+    "description": "O sistema cobre o que o alvo pede: a obrigação da norma, o tributo, o instrumento ou o cálculo do indicador.",
+    "domain": [
+      "sistemas"
+    ],
+    "family": "Sistemas",
+    "inverse": "suportado_por",
+    "name": "suporta",
+    "range": [
+      "reguladores-e-normas",
+      "tributos-e-contabilidade",
+      "instrumentos",
+      "indicadores"
+    ]
+  },
+  {
+    "description": "O valor do instrumento depende do objeto apontado no alvo, como o ativo subjacente, a taxa ou o índice.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Lastro e referência",
+    "inverse": "objeto_de",
+    "name": "tem_ativo_objeto",
+    "range": [
+      "instrumentos",
+      "indicadores"
+    ]
+  },
+  {
+    "description": "O alvo é o indicador que serve de meta de gestão do instrumento. O que define o rendimento é indexado_a.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Lastro e referência",
+    "inverse": "benchmark_de",
+    "name": "tem_benchmark",
+    "range": [
+      "indicadores"
+    ]
+  },
+  {
+    "description": "O instrumento sofre a regra tributária do alvo, que muda o retorno líquido.",
+    "domain": [
+      "instrumentos"
+    ],
+    "family": "Tributos e contabilidade",
+    "inverse": "tributa",
+    "name": "tributado_por",
+    "range": [
+      "tributos-e-contabilidade"
+    ]
+  },
+  {
+    "description": "O segmento ou o participante usa o sistema apontado no alvo no seu trabalho.",
+    "domain": [
+      "segmentos",
+      "participantes",
+      "reguladores-e-normas",
+      "infraestrutura"
+    ],
+    "family": "Sistemas",
+    "inverse": "usado_por",
+    "name": "usa_sistema",
+    "range": [
+      "sistemas"
+    ]
+  }
+]

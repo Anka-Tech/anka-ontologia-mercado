@@ -1,0 +1,38 @@
+[project]
+name = "anka-ontologia-mercado"
+dynamic = ["version"]
+description = "Servidor MCP da Anka Ontologia de Mercado"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=2.3.0,<3",
+    "pydantic>=2.12,<3",
+    "starlette>=0.48,<2",
+    "uvicorn>=0.31.1,<1",
+]
+
+[project.optional-dependencies]
+lambda = [
+    "httpx2>=2.10.0,<3",
+]
+
+[project.scripts]
+anka-ontologia-mercado = "anka_ontologia_mercado.__main__:main"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.10.0,<3",
+    "pytest>=8,<10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/anka_ontologia_mercado/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/anka_ontologia_mercado"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

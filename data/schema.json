@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anka Ontologia de Mercado: export",
+  "description": "One property per file of the export. JSONL files are described as the array of their lines.",
+  "type": "object",
+  "required": ["meta.json", "concepts.jsonl", "relations.jsonl", "mappings.jsonl", "predicates.json", "schemes.json"],
+  "additionalProperties": false,
+  "properties": {
+    "meta.json": {"$ref": "#/$defs/meta"},
+    "concepts.jsonl": {"type": "array", "items": {"$ref": "#/$defs/concept"}},
+    "relations.jsonl": {"type": "array", "items": {"$ref": "#/$defs/relation"}},
+    "mappings.jsonl": {"type": "array", "items": {"$ref": "#/$defs/mapping"}},
+    "predicates.json": {"type": "array", "items": {"$ref": "#/$defs/predicate"}},
+    "schemes.json": {"type": "array", "items": {"$ref": "#/$defs/scheme"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "optionalId": {"type": ["string", "null"], "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "optionalDate": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "url": {"type": "string", "pattern": "^https?://[^\\s\"<>`]+$"},
+    "text": {"type": "string", "minLength": 1},
+    "schemeId": {
+      "enum": ["indicadores", "infraestrutura", "instrumentos", "participantes", "reguladores-e-normas", "segmentos", "sistemas", "tributos-e-contabilidade"]
+    },
+    "predicateEnd": {
+      "anyOf": [
+        {"const": "any"},
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": ["documento", "indicadores", "infraestrutura", "instrumentos", "participantes", "reguladores-e-normas", "segmentos", "sistemas", "tributos-e-contabilidade"]
+          }
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": ["url", "checked_at"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {"$ref": "#/$defs/url"},
+        "checked_at": {"$ref": "#/$defs/date"}
+      }
+    },
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "meta": {
+      "type": "object",
+      "required": ["schema_version", "data_version", "rules_version", "license", "credit", "counts"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+        "data_version": {"$ref": "#/$defs/text"},
+        "rules_version": {"$ref": "#/$defs/text"},
+        "license": {"const": "CC BY 4.0"},
+        "credit": {"$ref": "#/$defs/text"},
+        "counts": {
+          "type": "object",
+          "required": ["concepts", "relations", "mappings", "predicates", "schemes"],
+          "additionalProperties": false,
+          "properties": {
+            "concepts": {"type": "integer"},
+            "relations": {"type": "integer"},
+            "mappings": {"type": "integer"},
+            "predicates": {"type": "integer"},
+            "schemes": {"type": "integer"}
+          }
+        }
+      }
+    },
+    "concept": {
+      "type": "object",
+      "required": ["id", "kind", "scheme", "prefLabel", "altLabels", "definition", "confidence", "status", "retired_at", "replaced_by", "verified_at", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"enum": ["concept", "segment", "system", "document"]},
+        "scheme": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/schemeId"}]},
+        "prefLabel": {"$ref": "#/$defs/text"},
+        "altLabels": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+        "definition": {"type": "string"},
+        "confidence": {"enum": ["verified", "unverified"]},
+        "status": {"enum": ["current", "retired"]},
+        "retired_at": {"$ref": "#/$defs/optionalDate"},
+        "replaced_by": {"$ref": "#/$defs/optionalId"},
+        "verified_at": {"$ref": "#/$defs/optionalDate"},
+        "sources": {"$ref": "#/$defs/sources"},
+        "legal_status": {"enum": ["in_force", "amended", "revoked", "in_consultation", "unknown"]},
+        "valid_from": {"$ref": "#/$defs/optionalDate"},
+        "valid_until": {"$ref": "#/$defs/optionalDate"},
+        "successor": {"$ref": "#/$defs/optionalId"},
+        "official_text_url": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/url"}]}
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": ["subject", "predicate", "object", "confidence", "sources", "historical", "valid_from", "valid_until"],
+      "additionalProperties": false,
+      "properties": {
+        "subject": {"$ref": "#/$defs/id"},
+        "predicate": {"$ref": "#/$defs/text"},
+        "object": {"$ref": "#/$defs/id"},
+        "confidence": {"enum": ["sourced", "unsourced"]},
+        "sources": {"$ref": "#/$defs/sources"},
+        "historical": {"type": "boolean"},
+        "valid_from": {"$ref": "#/$defs/optionalDate"},
+        "valid_until": {"$ref": "#/$defs/optionalDate"}
+      }
+    },
+    "mapping": {
+      "type": "object",
+      "required": ["subject", "predicate", "vocabulary", "term", "uri", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "subject": {"$ref": "#/$defs/id"},
+        "predicate": {"enum": ["exactMatch", "closeMatch", "broadMatch", "relatedMatch"]},
+        "vocabulary": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"},
+        "term": {"type": "string", "pattern": "^[^\\s]+$"},
+        "uri": {"$ref": "#/$defs/url"},
+        "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}}
+      }
+    },
+    "predicate": {
+      "type": "object",
+      "required": ["name", "family", "domain", "range", "inverse", "description"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"$ref": "#/$defs/text"},
+        "family": {"$ref": "#/$defs/text"},
+        "domain": {"$ref": "#/$defs/predicateEnd"},
+        "range": {"$ref": "#/$defs/predicateEnd"},
+        "inverse": {"type": ["string", "null"], "minLength": 1},
+        "description": {"type": "string"}
+      }
+    },
+    "scheme": {
+      "type": "object",
+      "required": ["id", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/schemeId"},
+        "label": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}
