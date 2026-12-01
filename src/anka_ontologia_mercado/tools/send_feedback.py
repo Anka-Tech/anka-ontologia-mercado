@@ -60,7 +60,7 @@ def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersi
         return SendFeedbackResponse()
 
     server.add_tool(
-        send_feedback,
+        usage.measured(NAME, send_feedback),
         name=NAME,
         title=TITLE,
         description=DESCRIPTION,

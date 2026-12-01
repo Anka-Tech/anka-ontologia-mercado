@@ -8,8 +8,10 @@ import anyio
 import httpx2
 from pydantic import BaseModel, Field, ValidationError
 
+from anka_ontologia_mercado import usage
 from anka_ontologia_mercado.dataset import default_data_dir, load_dataset
 from anka_ontologia_mercado.server import build_http_app, build_server
+from anka_ontologia_mercado.usage_log import emit_use
 
 MCP_PATH = "/mcp"
 MAX_BODY_BYTES = 65536
@@ -23,7 +25,9 @@ logging.getLogger("mcp").setLevel(logging.CRITICAL + 1)
 # Não volte a INFO: o httpx2 loga uma linha por pedido, e o endpoint público não tem login.
 logging.getLogger("httpx2").setLevel(logging.WARNING)
 
-_SERVER = build_server(load_dataset(default_data_dir()))
+_DATASET = load_dataset(default_data_dir())
+_SERVER = build_server(_DATASET)
+usage.set_use_sink(lambda event: emit_use(event, _DATASET.meta.data_version))
 
 
 class _Http(BaseModel):

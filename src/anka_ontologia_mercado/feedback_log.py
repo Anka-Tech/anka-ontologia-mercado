@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import threading
 from collections import Counter
@@ -22,16 +23,35 @@ LIMIT_WINDOW = timedelta(seconds=60)
 RecordType = Literal["feedback", "miss"]
 MAX_LINES_PER_WINDOW: dict[RecordType, int] = {"feedback": 5, "miss": 20}
 
+EMAIL = re.compile(r"(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+CNPJ_OR_CPF = re.compile(r"(?P<cnpj>\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2})|(?<!\d)\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?!\d)")
+PHONE = re.compile(r"(?<!\d)(?:\+55\s?)?(?:\(\d{2}\)\s?|\d{2}\s?)?9?\d{4}-?\d{4}(?!\d)")
+
+
+def _mask_cpf(match: re.Match[str]) -> str:
+    return match.group() if match.group("cnpj") else "[cpf]"
+
+
+# Não reordene: o CPF sai antes do telefone, senão 11 dígitos viram telefone.
+def mask_personal_data(text: str) -> str:
+    text = EMAIL.sub("[email]", text)
+    text = CNPJ_OR_CPF.sub(_mask_cpf, text)
+    return PHONE.sub("[telefone]", text)
+
+
 Source = Literal["user", "model"]
-ToolName = Annotated[str, AfterValidator(lambda name: name[:MAX_TOOL_CHARS])]
-Query = Annotated[str, AfterValidator(lambda query: query[:MAX_QUERY_CHARS])]
+ToolName = Annotated[str, AfterValidator(mask_personal_data), AfterValidator(lambda name: name[:MAX_TOOL_CHARS])]
+Query = Annotated[str, AfterValidator(mask_personal_data), AfterValidator(lambda query: query[:MAX_QUERY_CHARS])]
+Content = Annotated[
+    str, AfterValidator(mask_personal_data), AfterValidator(lambda content: content[:MAX_CONTENT_CHARS])
+]
 
 
 class FeedbackRecord(BaseModel):
     ts: AwareDatetime
     type: RecordType
     tool: ToolName | None
-    content: str | None
+    content: Content | None
     source: Source
     query: Query | None
     server_version: str

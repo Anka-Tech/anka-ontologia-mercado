@@ -129,7 +129,7 @@ def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersi
         )
 
     server.add_tool(
-        list_changes,
+        usage.measured(NAME, list_changes),
         name=NAME,
         title=TITLE,
         description=DESCRIPTION,

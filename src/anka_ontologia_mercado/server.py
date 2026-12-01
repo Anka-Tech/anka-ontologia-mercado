@@ -5,7 +5,7 @@ from typing import Protocol, runtime_checkable
 from mcp.server import MCPServer
 from starlette.applications import Starlette
 
-from anka_ontologia_mercado import __version__, tools
+from anka_ontologia_mercado import __version__, tools, usage
 from anka_ontologia_mercado.dataset import Dataset
 from anka_ontologia_mercado.index import ConceptIndex
 from anka_ontologia_mercado.update_check import LatestVersion
@@ -57,6 +57,7 @@ def build_server(dataset: Dataset, latest_version: LatestVersion | None = None) 
         version=__version__,
         subscriptions=False,
         log_level="WARNING",
+        middleware=[usage.track_client],
     )
     register_tools(server, index, latest_version)
     return server

@@ -85,7 +85,7 @@ def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersi
         return _found(index, resolution.concept, direction, predicate, limit, offset, include_history)
 
     server.add_tool(
-        list_relations,
+        usage.measured(NAME, list_relations),
         name=NAME,
         title=TITLE,
         description=DESCRIPTION,

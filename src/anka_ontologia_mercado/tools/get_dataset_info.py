@@ -6,7 +6,7 @@ from mcp.server import MCPServer
 from mcp.types import ToolAnnotations
 from pydantic import BaseModel, Field
 
-from anka_ontologia_mercado import __version__
+from anka_ontologia_mercado import __version__, usage
 from anka_ontologia_mercado.index import ConceptIndex
 from anka_ontologia_mercado.models import ConceptKind, Meta, Predicate, Relation, Scheme
 from anka_ontologia_mercado.server import SERVER_NAME
@@ -91,7 +91,7 @@ def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersi
         return described[include_history].model_copy(update={"package_update": package_update()})
 
     server.add_tool(
-        get_dataset_info,
+        usage.measured(NAME, get_dataset_info),
         name=NAME,
         title=TITLE,
         description=DESCRIPTION,

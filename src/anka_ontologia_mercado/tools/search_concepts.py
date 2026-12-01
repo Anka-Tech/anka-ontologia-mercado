@@ -70,7 +70,7 @@ def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersi
         )
 
     server.add_tool(
-        search_concepts,
+        usage.measured(NAME, search_concepts),
         name=NAME,
         title=TITLE,
         description=DESCRIPTION,
