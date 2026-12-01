@@ -3,11 +3,20 @@ import re
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
-from typing import TypeVar
+from typing import TypeVar, get_args
 
 from pydantic import BaseModel, TypeAdapter, ValidationError
 
-from anka_ontologia_mercado.models import Concept, Mapping, Meta, Predicate, Relation, Scheme
+from anka_ontologia_mercado.models import (
+    Change,
+    ChangeKind,
+    Concept,
+    Mapping,
+    Meta,
+    Predicate,
+    Relation,
+    Scheme,
+)
 
 SUPPORTED_MAJOR = 1
 DATA_DIR_VARIABLE = "ANKA_ONTOLOGIA_DATA"
@@ -41,6 +50,7 @@ class Dataset:
     mappings: tuple[Mapping, ...]
     predicates: dict[str, Predicate]
     schemes: tuple[Scheme, ...]
+    changes: tuple[Change, ...]
 
 
 def default_data_dir() -> Path:
@@ -68,6 +78,7 @@ def load_dataset(directory: Path) -> Dataset:
         mappings=tuple(mapping for _, mapping in _read_rows(directory / "mappings.jsonl", Mapping)),
         predicates={predicate.name: predicate for predicate in predicates},
         schemes=_read_document(directory / "schemes.json", TypeAdapter(tuple[Scheme, ...])),
+        changes=_read_changes(directory / "changes.jsonl"),
     )
 
 
@@ -114,6 +125,13 @@ def _read_concepts(path: Path) -> dict[str, Concept]:
             raise DatasetError(f"{path.name}, line {number}: repeated concept id {concept.id!r}")
         concepts[concept.id] = concept
     return concepts
+
+
+def _read_changes(path: Path) -> tuple[Change, ...]:
+    if not path.is_file():
+        return ()
+    known = frozenset(get_args(ChangeKind))
+    return tuple(change for _, change in _read_rows(path, Change) if change.kind in known)
 
 
 def _read_relations(path: Path, concepts: dict[str, Concept]) -> tuple[Relation, ...]:

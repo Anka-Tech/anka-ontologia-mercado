@@ -8,6 +8,18 @@ ConceptStatus = Literal["current", "retired"]
 LegalStatus = Literal["in_force", "amended", "revoked", "in_consultation", "unknown"]
 RelationConfidence = Literal["sourced", "unsourced"]
 MappingPredicate = Literal["exactMatch", "closeMatch", "broadMatch", "relatedMatch"]
+ChangeKind = Literal[
+    "release",
+    "concept_added",
+    "concept_changed",
+    "concept_retired",
+    "relation_added",
+    "relation_changed",
+    "relation_removed",
+    "mapping_added",
+    "mapping_changed",
+    "mapping_removed",
+]
 
 
 class ExportModel(BaseModel):
@@ -65,6 +77,31 @@ class Mapping(ExportModel):
     vocabulary: str
     term: str
     sources: tuple[Source, ...]
+
+
+class ChangeRelation(ExportModel):
+    subject: str
+    predicate: str
+    object: str
+
+
+class ChangeMapping(ExportModel):
+    subject: str
+    uri: str
+
+
+class Change(ExportModel):
+    data_version: str
+    # Não troque por `ChangeKind`: kind novo de versão menor tem de carregar.
+    kind: str
+    concept: str | None = None
+    relation: ChangeRelation | None = None
+    mapping: ChangeMapping | None = None
+    fields: tuple[str, ...] = ()
+    before: dict[str, str | bool | None] | None = None
+    after: dict[str, str | bool | None] | None = None
+    previous_version: str | None = None
+    counts: dict[str, int] | None = None
 
 
 class Predicate(ExportModel):

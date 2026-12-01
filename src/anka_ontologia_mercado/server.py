@@ -37,7 +37,13 @@ def build_instructions(index: ConceptIndex) -> str:
         "A default query brings only what is current. With include_history=true, answers also include "
         "retired concepts, revoked norms and historical relations. Each answer reports in "
         "omitted_non_current how many items were left out. A not_found status is a fact about the "
-        "result: the base returned nothing for that term, and the answer says what the base covers."
+        "result: the base returned nothing for that term, and the answer says what the base covers.\n\n"
+        "Answers saved from an earlier version of the data can go stale. Save the data_version together "
+        "with each answer you keep (only get_dataset_info and list_changes return it), and before "
+        "reusing a saved answer call list_changes with since=<that data_version> to see what changed "
+        "after it (at most 100 changes per page, with limit and offset). Without since, list_changes "
+        "returns the whole registry of changes, and a null registry_from means no changes were "
+        "recorded yet."
     )
 
 

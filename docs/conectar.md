@@ -13,7 +13,9 @@ Use a URL exatamente como está.
 
 Se o seu agente edita a própria configuração, cole nele o [prompt de conexão](prompt-de-conexao.md).
 
-Para testar a conexão, peça: "Chame a ferramenta `get_dataset_info` do servidor `anka-ontologia-mercado`".
+Para testar a conexão, peça: "Chame a ferramenta `get_dataset_info` do servidor `anka-ontologia-mercado`". Para testar o registro de mudanças, peça: "Chame a ferramenta `list_changes` do servidor `anka-ontologia-mercado`".
+
+Guarde o `data_version` junto de cada resposta que você reutilizar. Antes de reutilizá-la depois de um release novo, chame `list_changes` com `since=<data_version em que você guardou a resposta>`: ela devolve só o que mudou depois. Sem `since`, devolve o registro inteiro, até 100 linhas por página (`limit` e `offset`).
 
 **Versões do protocolo MCP.** O servidor responde à revisão 2026-07-28 e às revisões 2024-11-05, 2025-03-26, 2025-06-18 e 2025-11-25. Um cliente em qualquer uma delas pode se conectar.
 

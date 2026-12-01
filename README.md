@@ -30,9 +30,12 @@ Transporte HTTP (Streamable HTTP), sem login.
 | `get_concept` | O que é este conceito, quais são as fontes e com o que ele se relaciona? |
 | `list_relations` | Quais são as relações deste conceito, por direção ou por tipo? |
 | `get_dataset_info` | O que a base cobre, em que versão está e sob qual licença? |
+| `list_changes` | O que mudou no dado desde a versão em que guardei uma resposta? |
 | `send_feedback` | Como aviso que uma resposta está errada ou que falta algo? |
 
-Por padrão, as respostas trazem só o que é vigente. Com `include_history`, as quatro ferramentas de consulta incluem também conceitos aposentados, normas revogadas e relações históricas.
+Por padrão, as respostas trazem só o que é vigente. Com `include_history`, as quatro ferramentas de consulta que o aceitam (`search_concepts`, `get_concept`, `list_relations` e `get_dataset_info`) incluem também conceitos aposentados, normas revogadas e relações históricas. `list_changes` não usa `include_history`: o registro de mudanças já traz os conceitos aposentados e as relações removidas.
+
+**Resposta guardada envelhece.** Guarde o `data_version` (vem de `get_dataset_info` e de `list_changes`) junto da resposta. Antes de reutilizá-la numa versão posterior do dado, chame `list_changes` com `since=<esse data_version>`: ela devolve só o que mudou depois, por conceito, tipo de mudança e página (`limit` de 1 a 100, `offset`). Sem `since`, devolve o registro inteiro. Um `registry_from` nulo quer dizer que ainda não há registro, não que nada mudou.
 
 `send_feedback` é a única ferramenta que não é só de leitura: ela registra o seu texto no log do servidor e não altera a base. O servidor também registra os termos que não encontra. **Não inclua dado pessoal** no feedback nem nas consultas.
 

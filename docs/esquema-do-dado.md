@@ -8,7 +8,7 @@ Este documento descreve os arquivos do export da Anka Ontologia de Mercado, para
 
 ## Arquivos
 
-O export é uma pasta com sete arquivos em UTF-8.
+O export é uma pasta com oito arquivos em UTF-8. `changes.jsonl` é opcional: um export 1.0.0 não o tem.
 
 | Arquivo | Formato | Conteúdo |
 | --- | --- | --- |
@@ -16,9 +16,10 @@ O export é uma pasta com sete arquivos em UTF-8.
 | `concepts.jsonl` | um objeto JSON por linha | conceitos |
 | `relations.jsonl` | um objeto JSON por linha | relações entre conceitos |
 | `mappings.jsonl` | um objeto JSON por linha | ligações com vocabulários externos |
+| `changes.jsonl` | um objeto JSON por linha | registro acumulado das mudanças de cada release; opcional |
 | `predicates.json` | uma lista JSON | catálogo dos tipos de relação |
 | `schemes.json` | uma lista JSON | esquemas de conceitos |
-| `schema.json` | JSON | esquema dos outros seis arquivos |
+| `schema.json` | JSON | esquema dos outros sete arquivos |
 
 Nos arquivos `.jsonl`, separe as linhas só por `\n`. Um texto pode conter outros separadores de linha do Unicode, como U+2028.
 
@@ -36,6 +37,11 @@ Nos arquivos `.jsonl`, separe as linhas só por `\n`. Um texto pode conter outro
 - Remover ou renomear um campo sobe a versão maior. Antes disso, um release traz o campo antigo e o novo juntos.
 - Recuse um export com versão maior que você não conhece.
 - Ignore os campos que você não conhece.
+- Ignore a linha de `changes.jsonl` cujo `kind` você não conhece: um `kind` novo sobe a versão menor.
+
+Histórico das versões menores:
+
+- **1.1.0:** acrescenta `changes.jsonl`. Um export 1.0.0 não tem o arquivo, e quem lê deve tratá-lo como um registro vazio.
 
 ## `meta.json`
 
@@ -113,6 +119,26 @@ Cada linha de `mappings.jsonl` liga um conceito a um termo de um vocabulário ex
 | `vocabulary` | texto | nome do vocabulário externo | obrigatório |
 | `term` | texto | termo no vocabulário externo | obrigatório |
 | `sources` | lista de `source` | fontes da ligação | obrigatório; a lista pode ser vazia |
+
+## `change`
+
+Cada linha de `changes.jsonl` é uma mudança de uma entidade num release. O arquivo é acumulado desde o primeiro release e só cresce: uma linha publicada não é reescrita nem apagada, e corrigir uma linha errada é uma linha nova no release seguinte. A chave é `data_version` mais `kind` mais a chave da entidade (`concept`, `relation` ou `mapping`). O servidor devolve o registro pela ferramenta `list_changes`, no máximo 100 linhas por página.
+
+| Campo | Tipo | Valores | Presença |
+| --- | --- | --- | --- |
+| `data_version` | texto | o release em que a mudança foi a público | obrigatório |
+| `kind` | texto | `release`, `concept_added`, `concept_changed`, `concept_retired`, `relation_added`, `relation_changed`, `relation_removed`, `mapping_added`, `mapping_changed`, `mapping_removed` | obrigatório |
+| `concept` | texto | `id` do conceito; nas linhas de conceito e de mapeamento | opcional |
+| `relation` | objeto | `subject`, `predicate` e `object` da relação; nas linhas de relação | opcional |
+| `mapping` | objeto | `subject` e `uri` do mapeamento; nas linhas de mapeamento | opcional |
+| `fields` | lista de textos | os campos que mudaram; nas linhas `*_changed` e `concept_retired` | opcional |
+| `before`, `after` | objeto | valor antigo e novo só dos campos curtos que mudaram, listados abaixo | opcional |
+| `previous_version` | texto | o release anterior; `null` no primeiro; só na linha `release` | opcional |
+| `counts` | objeto | quantas linhas de cada `kind` o release trouxe; só na linha `release` | opcional |
+
+Campos curtos, com antes e depois: no conceito, `status`, `legal_status`, `valid_from`, `valid_until`, `successor`, `replaced_by` e `confidence`; na relação, `historical`, `confidence`, `valid_from` e `valid_until`; no mapeamento, `predicate`. Os outros campos, como `definition`, `altLabels` e `sources`, aparecem só pelo nome em `fields`; leia o valor atual no conceito.
+
+Cada release, inclusive um sem mudança, tem uma linha `release`, que marca a versão. A relação removida não existe mais em `relations.jsonl`, por isso a linha guarda o trio `subject`, `predicate`, `object` inteiro. Uma linha de conceito sempre aponta um `id` do export, mesmo aposentado.
 
 ## `predicate`
 

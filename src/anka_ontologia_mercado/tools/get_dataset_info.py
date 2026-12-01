@@ -18,7 +18,9 @@ DESCRIPTION = (
     "schema and rules versions, license, credit, the concept schemes and kinds with their concept counts, "
     "and the catalog of relation types with their meaning, inverse and number of relations. The current "
     "and total numbers of concepts always come together; the counts per scheme, kind and relation type "
-    "cover current items, or every item with include_history. The content is written in Brazilian Portuguese."
+    "cover current items, or every item with include_history. `last_release_changes` says how many changes "
+    "the latest release brought (the details are in `list_changes`), or is null when there is no registry. "
+    "The content is written in Brazilian Portuguese."
 )
 CREDIT = "Anka Ontologia de Mercado, Anka Tech, licença CC BY 4.0"
 # Mantenha igual a `index.ConceptIndex._is_hierarchy_link`.
@@ -44,6 +46,13 @@ class PredicateEntry(Predicate):
     relations: int
 
 
+class LastReleaseChanges(BaseModel):
+    data_version: str
+    previous_version: str | None
+    total: int
+    counts: dict[str, int]
+
+
 class DatasetInfoResponse(BaseModel):
     dataset: DatasetDescription
     server_version: str
@@ -52,6 +61,7 @@ class DatasetInfoResponse(BaseModel):
     schemes: tuple[SchemeEntry, ...]
     kinds: dict[ConceptKind, int]
     predicates: tuple[PredicateEntry, ...]
+    last_release_changes: LastReleaseChanges | None
 
 
 def register(server: MCPServer, index: ConceptIndex) -> None:
@@ -94,7 +104,22 @@ def _describe(index: ConceptIndex, include_history: bool) -> DatasetInfoResponse
         ),
         kinds={kind: by_kind[kind] for kind in get_args(ConceptKind)},
         predicates=_catalog(index, include_history),
+        last_release_changes=_last_release_changes(index),
     )
+
+
+def _last_release_changes(index: ConceptIndex) -> LastReleaseChanges | None:
+    current = index.dataset.meta.data_version
+    for change in index.dataset.changes:
+        if change.kind == "release" and change.data_version == current:
+            counts = change.counts or {}
+            return LastReleaseChanges(
+                data_version=current,
+                previous_version=change.previous_version,
+                total=sum(amount for kind, amount in counts.items() if kind != "release"),
+                counts=counts,
+            )
+    return None
 
 
 def _catalog(index: ConceptIndex, include_history: bool) -> tuple[PredicateEntry, ...]:

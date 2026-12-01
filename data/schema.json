@@ -3,7 +3,7 @@
   "title": "Anka Ontologia de Mercado: export",
   "description": "One property per file of the export. JSONL files are described as the array of their lines.",
   "type": "object",
-  "required": ["meta.json", "concepts.jsonl", "relations.jsonl", "mappings.jsonl", "predicates.json", "schemes.json"],
+  "required": ["meta.json", "concepts.jsonl", "relations.jsonl", "mappings.jsonl", "predicates.json", "schemes.json", "changes.jsonl"],
   "additionalProperties": false,
   "properties": {
     "meta.json": {"$ref": "#/$defs/meta"},
@@ -11,7 +11,8 @@
     "relations.jsonl": {"type": "array", "items": {"$ref": "#/$defs/relation"}},
     "mappings.jsonl": {"type": "array", "items": {"$ref": "#/$defs/mapping"}},
     "predicates.json": {"type": "array", "items": {"$ref": "#/$defs/predicate"}},
-    "schemes.json": {"type": "array", "items": {"$ref": "#/$defs/scheme"}}
+    "schemes.json": {"type": "array", "items": {"$ref": "#/$defs/scheme"}},
+    "changes.jsonl": {"type": "array", "items": {"$ref": "#/$defs/change"}}
   },
   "$defs": {
     "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
@@ -141,6 +142,73 @@
       "properties": {
         "id": {"$ref": "#/$defs/schemeId"},
         "label": {"$ref": "#/$defs/text"}
+      }
+    },
+    "changeKind": {
+      "enum": ["concept_added", "concept_changed", "concept_retired", "relation_added", "relation_changed", "relation_removed", "mapping_added", "mapping_changed", "mapping_removed"]
+    },
+    "shortFields": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {"anyOf": [{"type": "null"}, {"enum": ["current", "retired"]}]},
+        "legal_status": {"anyOf": [{"type": "null"}, {"enum": ["in_force", "amended", "revoked", "in_consultation", "unknown"]}]},
+        "valid_from": {"$ref": "#/$defs/optionalDate"},
+        "valid_until": {"$ref": "#/$defs/optionalDate"},
+        "successor": {"$ref": "#/$defs/optionalId"},
+        "replaced_by": {"$ref": "#/$defs/optionalId"},
+        "confidence": {"anyOf": [{"type": "null"}, {"enum": ["verified", "unverified", "sourced", "unsourced"]}]},
+        "historical": {"type": ["boolean", "null"]},
+        "predicate": {"anyOf": [{"type": "null"}, {"enum": ["exactMatch", "closeMatch", "broadMatch", "relatedMatch"]}]}
+      }
+    },
+    "change": {
+      "type": "object",
+      "required": ["data_version", "kind"],
+      "additionalProperties": false,
+      "properties": {
+        "data_version": {"$ref": "#/$defs/date"},
+        "kind": {"anyOf": [{"const": "release"}, {"$ref": "#/$defs/changeKind"}]},
+        "concept": {"$ref": "#/$defs/id"},
+        "relation": {
+          "type": "object",
+          "required": ["subject", "predicate", "object"],
+          "additionalProperties": false,
+          "properties": {
+            "subject": {"$ref": "#/$defs/id"},
+            "predicate": {"$ref": "#/$defs/text"},
+            "object": {"$ref": "#/$defs/id"}
+          }
+        },
+        "mapping": {
+          "type": "object",
+          "required": ["subject", "uri"],
+          "additionalProperties": false,
+          "properties": {
+            "subject": {"$ref": "#/$defs/id"},
+            "uri": {"$ref": "#/$defs/url"}
+          }
+        },
+        "fields": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+        "before": {"$ref": "#/$defs/shortFields"},
+        "after": {"$ref": "#/$defs/shortFields"},
+        "previous_version": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/date"}]},
+        "counts": {
+          "type": "object",
+          "required": ["concept_added", "concept_changed", "concept_retired", "relation_added", "relation_changed", "relation_removed", "mapping_added", "mapping_changed", "mapping_removed"],
+          "additionalProperties": false,
+          "properties": {
+            "concept_added": {"type": "integer"},
+            "concept_changed": {"type": "integer"},
+            "concept_retired": {"type": "integer"},
+            "relation_added": {"type": "integer"},
+            "relation_changed": {"type": "integer"},
+            "relation_removed": {"type": "integer"},
+            "mapping_added": {"type": "integer"},
+            "mapping_changed": {"type": "integer"},
+            "mapping_removed": {"type": "integer"}
+          }
+        }
       }
     }
   }

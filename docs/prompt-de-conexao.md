@@ -16,5 +16,9 @@ Transporte: HTTP (Streamable HTTP). Sem login.
    a seção do cliente dele em docs/conectar.md, no repositório da Anka Ontologia de Mercado.
 4. Reinicie ou recarregue o cliente, se for preciso. Se só o usuário puder fazer isso, peça e espere.
 5. Por fim, chame a ferramenta get_dataset_info do servidor e responda com a versão do dado
-   (data_version) e o que a base cobre.
+   (data_version) e o que a base cobre. Chame também list_changes, sem parâmetros, e diga quantas
+   mudanças ela devolveu.
+6. Guarde o data_version junto de cada resposta do servidor que você reutilizar. Antes de reutilizar
+   uma resposta guardada de uma versão anterior do dado, chame list_changes com
+   since=<data_version em que você guardou a resposta>. Sem since, ela devolve o registro inteiro.
 ```
