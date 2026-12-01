@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "anka-ontologia-mercado": {
+      "command": "uvx",
+      "args": ["anka-ontologia-mercado"]
+    }
+  }
+}

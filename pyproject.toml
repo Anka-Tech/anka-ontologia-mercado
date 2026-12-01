@@ -2,6 +2,10 @@
 name = "anka-ontologia-mercado"
 dynamic = ["version"]
 description = "Servidor MCP da Anka Ontologia de Mercado"
+readme = "docs/pacote.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-DATA"]
+authors = [{ name = "Anka Tech" }]
 requires-python = ">=3.10"
 dependencies = [
     "mcp>=2.3.0,<3",
@@ -14,6 +18,11 @@ dependencies = [
 lambda = [
     "httpx2>=2.10.0,<3",
 ]
+
+[project.urls]
+Homepage = "https://github.com/Anka-Tech/anka-ontologia-mercado"
+Source = "https://github.com/Anka-Tech/anka-ontologia-mercado"
+Issues = "https://github.com/Anka-Tech/anka-ontologia-mercado/issues"
 
 [project.scripts]
 anka-ontologia-mercado = "anka_ontologia_mercado.__main__:main"
@@ -33,6 +42,9 @@ path = "src/anka_ontologia_mercado/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/anka_ontologia_mercado"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "anka_ontologia_mercado/data"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -9,6 +9,7 @@ from anka_ontologia_mercado import usage
 from anka_ontologia_mercado.index import ConceptIndex
 from anka_ontologia_mercado.models import Concept, ConceptConfidence, ConceptKind, ConceptStatus
 from anka_ontologia_mercado.responses import Coverage, ResolutionStatus
+from anka_ontologia_mercado.update_check import LatestVersion
 
 NAME = "search_concepts"
 TITLE = "Search concepts"
@@ -48,7 +49,7 @@ class SearchConceptsResponse(BaseModel):
     coverage: Coverage | None = None
 
 
-def register(server: MCPServer, index: ConceptIndex) -> None:
+def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None:
     def search_concepts(
         query: Annotated[str, Field(description="Term looked up in concept labels and synonyms.")],
         limit: Annotated[int, Field(ge=1, le=MAX_LIMIT, description="Maximum number of results.")] = DEFAULT_LIMIT,

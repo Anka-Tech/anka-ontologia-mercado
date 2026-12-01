@@ -1,0 +1,13 @@
+{
+  "name": "anka-tech",
+  "owner": {
+    "name": "Anka Tech"
+  },
+  "plugins": [
+    {
+      "name": "anka-ontologia-mercado",
+      "source": "./plugin",
+      "description": "Servidor MCP local da Anka Ontologia de Mercado: conceitos, relações e fontes do mercado financeiro brasileiro, com o dado embutido."
+    }
+  ]
+}

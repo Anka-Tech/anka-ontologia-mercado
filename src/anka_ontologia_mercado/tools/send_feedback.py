@@ -14,6 +14,7 @@ from anka_ontologia_mercado.feedback_log import (
     utc_now,
 )
 from anka_ontologia_mercado.index import ConceptIndex
+from anka_ontologia_mercado.update_check import LatestVersion
 
 NAME = "send_feedback"
 TITLE = "Send feedback"
@@ -28,7 +29,7 @@ class SendFeedbackResponse(BaseModel):
     recorded: Literal[True] = True
 
 
-def register(server: MCPServer, index: ConceptIndex) -> None:
+def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None:
     data_version = index.dataset.meta.data_version
 
     def send_feedback(

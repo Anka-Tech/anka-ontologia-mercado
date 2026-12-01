@@ -9,6 +9,7 @@ from anka_ontologia_mercado.index import Ambiguous, ConceptIndex, NotFound
 from anka_ontologia_mercado.models import Concept
 from anka_ontologia_mercado.relations_query import QueryDirection, query_relations
 from anka_ontologia_mercado.responses import ConceptRef, Coverage, RelationView, ResolutionStatus
+from anka_ontologia_mercado.update_check import LatestVersion
 
 NAME = "list_relations"
 TITLE = "List relations of a concept"
@@ -42,7 +43,7 @@ class ListRelationsResponse(BaseModel):
     valid_predicates: tuple[str, ...] | None = None
 
 
-def register(server: MCPServer, index: ConceptIndex) -> None:
+def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None:
     def list_relations(
         concept: Annotated[str, Field(description="Concept id, or its exact preferred label or synonym.")],
         direction: Annotated[

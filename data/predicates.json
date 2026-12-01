@@ -508,6 +508,18 @@
     ]
   },
   {
+    "description": "A norma detalha ou executa a norma do alvo, de hierarquia maior, que ela diz regulamentar ou cumprir. Mudar o texto do alvo é altera; orientar a aplicação de norma de requisito é orienta.",
+    "domain": [
+      "reguladores-e-normas"
+    ],
+    "family": "Regulação",
+    "inverse": "regulamentada_por",
+    "name": "regulamenta",
+    "range": [
+      "reguladores-e-normas"
+    ]
+  },
+  {
     "description": "Ligação associativa entre dois conceitos, sem hierarquia, que nenhuma relação tipada do catálogo descreve. Vale nos dois sentidos.",
     "domain": "any",
     "family": "Núcleo do SKOS e mapeamentos",

@@ -20,6 +20,7 @@ Transporte HTTP (Streamable HTTP), sem login.
   ```
 
 - **Claude Desktop, Cursor, VS Code, Codex e Gemini CLI:** veja o passo de cada um em [Como conectar](docs/conectar.md).
+- **Servidor local, em stdio:** `uvx anka-ontologia-mercado`, ou o plugin do Claude Code (`/plugin marketplace add Anka-Tech/anka-ontologia-mercado`). O servidor local consulta `pypi.org` uma vez por sessão, para avisar de versão nova. Veja [Servidor local](docs/conectar.md#servidor-local).
 - **Sem ler documentação:** cole no seu agente o [prompt de conexão](docs/prompt-de-conexao.md).
 
 ## Ferramentas

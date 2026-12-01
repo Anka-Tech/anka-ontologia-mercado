@@ -8,6 +8,7 @@ from anka_ontologia_mercado import usage
 from anka_ontologia_mercado.index import Ambiguous, ConceptIndex, NotFound
 from anka_ontologia_mercado.models import Concept, Mapping
 from anka_ontologia_mercado.responses import ConceptRef, Coverage, RelationView, ResolutionStatus
+from anka_ontologia_mercado.update_check import LatestVersion
 
 NAME = "get_concept"
 TITLE = "Get a concept"
@@ -44,7 +45,7 @@ class GetConceptResponse(BaseModel):
     coverage: Coverage | None = None
 
 
-def register(server: MCPServer, index: ConceptIndex) -> None:
+def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None:
     def get_concept(
         concept: Annotated[str, Field(description="Concept id, or its exact preferred label or synonym.")],
         include_history: Annotated[

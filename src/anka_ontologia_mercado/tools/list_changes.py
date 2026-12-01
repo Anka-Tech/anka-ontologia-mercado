@@ -9,6 +9,7 @@ from anka_ontologia_mercado.changes_query import is_known_version, known_version
 from anka_ontologia_mercado.index import Ambiguous, ConceptIndex, NotFound
 from anka_ontologia_mercado.models import Change, ChangeKind
 from anka_ontologia_mercado.responses import ConceptRef, Coverage, ResolutionStatus
+from anka_ontologia_mercado.update_check import LatestVersion
 
 NAME = "list_changes"
 TITLE = "List changes of the data"
@@ -54,7 +55,7 @@ class ListChangesResponse(BaseModel):
     omitted_non_current: int | None = None
 
 
-def register(server: MCPServer, index: ConceptIndex) -> None:
+def register(server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None:
     dataset = index.dataset
     current = dataset.meta.data_version
 

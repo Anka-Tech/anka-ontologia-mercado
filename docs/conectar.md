@@ -19,7 +19,7 @@ Guarde o `data_version` junto de cada resposta que você reutilizar. Antes de re
 
 **Versões do protocolo MCP.** O servidor responde à revisão 2026-07-28 e às revisões 2024-11-05, 2025-03-26, 2025-06-18 e 2025-11-25. Um cliente em qualquer uma delas pode se conectar.
 
-Destinos: [claude.ai](#claudeai) · [ChatGPT](#chatgpt) · [Claude Code](#claude-code) · [Claude Desktop](#claude-desktop) · [Cursor](#cursor) · [VS Code](#vs-code) · [Codex](#codex) · [Gemini CLI](#gemini-cli)
+Destinos: [claude.ai](#claudeai) · [ChatGPT](#chatgpt) · [Claude Code](#claude-code) · [Claude Desktop](#claude-desktop) · [Cursor](#cursor) · [VS Code](#vs-code) · [Codex](#codex) · [Gemini CLI](#gemini-cli) · [Servidor local](#servidor-local)
 
 Os menus e comandos abaixo foram conferidos na documentação de cada cliente em 27/11/2026. Eles podem mudar.
 
@@ -235,3 +235,26 @@ Confira com `gemini mcp list`.
 **Protocolo:** as páginas citadas não informam suporte à revisão 2026-07-28 (consulta em 27/11/2026).
 
 **Documentação, conferida em 27/11/2026:** [MCP servers with Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) e [MCP no Antigravity CLI](https://antigravity.google/docs/mcp?tab=cli).
+
+## Servidor local
+
+O mesmo servidor roda na sua máquina, em stdio, com o dado embutido no pacote. Você precisa do [uv](https://docs.astral.sh/uv/). Este servidor não usa a URL acima nem o transporte HTTP.
+
+```bash
+uvx anka-ontologia-mercado
+```
+
+**Claude Code, pelo plugin.** Dentro de uma sessão:
+
+```text
+/plugin marketplace add Anka-Tech/anka-ontologia-mercado
+/plugin install anka-ontologia-mercado@anka-tech
+```
+
+O plugin só registra o comando `uvx anka-ontologia-mercado`. Sem plugin, o equivalente é `claude mcp add anka-ontologia-mercado -- uvx anka-ontologia-mercado`.
+
+**Outros clientes.** Registre um servidor stdio com `command` `uvx` e `args` `["anka-ontologia-mercado"]`.
+
+**Versão do dado.** A versão do pacote é a do dado: `2026.12.1` traz o dado de `2026-12-01`. O `uvx` reaproveita a versão em cache. Para atualizar, rode `uvx anka-ontologia-mercado@latest`.
+
+**Aviso de versão nova.** Na primeira chamada de `get_dataset_info` de cada sessão, o servidor local consulta `pypi.org`, com limite de 2 segundos, e preenche `package_update` quando há versão mais nova. A consulta mostra o seu endereço IP ao PyPI e não envia nenhum dado seu além do que uma requisição HTTP carrega. Sem rede ou com qualquer falha, `package_update` vem vazio e o resto da resposta não muda. O servidor remoto não faz essa consulta.

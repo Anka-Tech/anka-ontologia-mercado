@@ -8,20 +8,21 @@ from starlette.applications import Starlette
 from anka_ontologia_mercado import __version__, tools
 from anka_ontologia_mercado.dataset import Dataset
 from anka_ontologia_mercado.index import ConceptIndex
+from anka_ontologia_mercado.update_check import LatestVersion
 
 SERVER_NAME = "Anka Ontologia de Mercado"
 
 
 @runtime_checkable
 class ToolModule(Protocol):
-    def register(self, server: MCPServer, index: ConceptIndex) -> None: ...
+    def register(self, server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None: ...
 
 
-def register_tools(server: MCPServer, index: ConceptIndex) -> None:
+def register_tools(server: MCPServer, index: ConceptIndex, latest_version: LatestVersion | None) -> None:
     for found in pkgutil.iter_modules(tools.__path__, f"{tools.__name__}."):
         module = importlib.import_module(found.name)
         if isinstance(module, ToolModule):
-            module.register(server, index)
+            module.register(server, index, latest_version)
 
 
 def build_instructions(index: ConceptIndex) -> str:
@@ -47,7 +48,7 @@ def build_instructions(index: ConceptIndex) -> str:
     )
 
 
-def build_server(dataset: Dataset) -> MCPServer:
+def build_server(dataset: Dataset, latest_version: LatestVersion | None = None) -> MCPServer:
     index = ConceptIndex(dataset)
     server = MCPServer(
         name=SERVER_NAME,
@@ -57,7 +58,7 @@ def build_server(dataset: Dataset) -> MCPServer:
         subscriptions=False,
         log_level="WARNING",
     )
-    register_tools(server, index)
+    register_tools(server, index, latest_version)
     return server
 
 

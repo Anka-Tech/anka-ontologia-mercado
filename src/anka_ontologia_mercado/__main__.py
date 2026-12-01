@@ -8,6 +8,7 @@ from pydantic import BaseModel
 
 from anka_ontologia_mercado.dataset import DatasetError, default_data_dir, load_dataset
 from anka_ontologia_mercado.server import build_http_app, build_server
+from anka_ontologia_mercado.update_check import fetch_latest_version
 
 
 class Options(BaseModel):
@@ -24,11 +25,10 @@ def main(argv: list[str] | None = None) -> int:
     except DatasetError as error:
         print(f"{type(error).__name__}: {error}", file=sys.stderr)
         return 1
-    server = build_server(dataset)
     if options.transport == "stdio":
-        server.run("stdio")
+        build_server(dataset, latest_version=fetch_latest_version).run("stdio")
     else:
-        app = build_http_app(server, options.host)
+        app = build_http_app(build_server(dataset), options.host)
         # Mantenha o access log desligado: ele grava o IP do cliente.
         uvicorn.run(app, host=options.host, port=options.port, access_log=False)
     return 0

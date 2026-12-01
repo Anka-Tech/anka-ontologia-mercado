@@ -1,0 +1,7 @@
+{
+  "name": "anka-ontologia-mercado",
+  "description": "Servidor MCP local da Anka Ontologia de Mercado: conceitos, relações e fontes do mercado financeiro brasileiro, com o dado embutido.",
+  "author": {
+    "name": "Anka Tech"
+  }
+}
