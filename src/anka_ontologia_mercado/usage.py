@@ -52,7 +52,7 @@ def record_use(event: UseEvent) -> None:
 
 
 OK_STATUS = "ok"
-ERROR_STATUS = "erro"
+ERROR_STATUS = "error"
 
 _client_name: ContextVar[str | None] = ContextVar("client_name", default=None)
 

@@ -9,16 +9,16 @@ from anka_ontologia_mercado import __version__
 from anka_ontologia_mercado.feedback_log import utc_now
 from anka_ontologia_mercado.usage import UseEvent
 
-EVENT = "anka_uso"
+EVENT = "anka_usage"
 
 Tool = Literal[
     "search_concepts", "get_concept", "list_relations", "list_changes", "get_dataset_info", "send_feedback"
 ]
 Status = Literal[
-    "found", "ambiguous", "not_found", "unknown_predicate", "unknown_version", "unknown_kind", "ok", "erro"
+    "found", "ambiguous", "not_found", "unknown_predicate", "unknown_version", "unknown_kind", "ok", "error"
 ]
 Latency = Literal["lt_100ms", "100ms_1s", "1s_5s", "gte_5s"]
-Client = Literal["claude_code", "codex", "cursor", "outro", "desconhecido"]
+Client = Literal["claude_code", "codex", "cursor", "other", "unknown"]
 
 # Uma linha por categoria; só entra nome com fonte confirmada. Chave: prefixo do nome já normalizado.
 CLIENT_CATEGORIES: dict[str, Client] = {
@@ -31,7 +31,7 @@ LATENCY_BANDS: tuple[tuple[float, Latency], ...] = ((0.1, "lt_100ms"), (1.0, "10
 
 
 class UsageRecord(BaseModel):
-    event: Literal["anka_uso"] = EVENT
+    event: Literal["anka_usage"] = EVENT
     hour: AwareDatetime
     tool: Tool
     status: Status
@@ -50,12 +50,12 @@ class UsageRecord(BaseModel):
 
 def client_category(name: str | None) -> Client:
     if name is None:
-        return "desconhecido"
+        return "unknown"
     normalized = name.lower().replace(" ", "_").replace("-", "_")
     for prefix, category in CLIENT_CATEGORIES.items():
         if normalized.startswith(prefix):
             return category
-    return "outro"
+    return "other"
 
 
 def latency_band(seconds: float) -> Latency:

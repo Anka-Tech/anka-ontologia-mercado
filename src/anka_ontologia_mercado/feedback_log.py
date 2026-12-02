@@ -36,7 +36,7 @@ def _mask_cpf(match: re.Match[str]) -> str:
 def mask_personal_data(text: str) -> str:
     text = EMAIL.sub("[email]", text)
     text = CNPJ_OR_CPF.sub(_mask_cpf, text)
-    return PHONE.sub("[telefone]", text)
+    return PHONE.sub("[phone]", text)
 
 
 Source = Literal["user", "model"]
