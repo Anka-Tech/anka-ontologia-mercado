@@ -2,6 +2,60 @@
 
 Uma entrada por release, a mais nova no topo. O mesmo texto vai ao GitHub Release da tag. Seção sem mudança não aparece.
 
+## v2026.12.3 — 2026-12-03
+
+### Versão e data
+
+Versão: `v2026.12.3`
+
+Data: 2026-12-03
+
+### Dado
+
+Total no dado: 833 conceitos, 2.238 relações, 18 mapeamentos, 53 predicados, 8 esquemas.
+
+Mudanças neste release:
+
+- `concept_added`: 25
+- `relation_added`: 32
+
+**Conceitos adicionados**
+
+- `eliminacao-e-conservacao-de-dados-pessoais` — Eliminação e conservação de dados pessoais
+- `guarda-das-informacoes-de-conhecimento-de-funcionarios-parceiros-e-prestadores-de-pld-ft-circular-3-978-art-67-ii` — Guarda das informações de conhecimento de funcionários, parceiros e prestadores de PLD/FT (Circular 3.978, art. 67, II)
+- `guarda-das-informacoes-de-conhecimento-do-cliente-de-pld-ft-circular-3-978-art-67-i` — Guarda das informações de conhecimento do cliente de PLD/FT (Circular 3.978, art. 67, I)
+- `guarda-de-cadastro-e-registros-de-pld-ft-lei-9-613` — Guarda de cadastro e registros de PLD/FT (Lei 9.613)
+- `guarda-de-dados-dos-mecanismos-de-acompanhamento-e-controle-de-baas-resolucao-conjunta-16-capitulo-vii` — Guarda de dados dos mecanismos de acompanhamento e controle de BaaS (Resolução Conjunta 16, Capítulo VII)
+- `guarda-de-documentos-de-baas-apos-a-extincao-do-contrato` — Guarda de documentos de BaaS após a extinção do contrato
+- `guarda-de-documentos-de-pld-ft-a-disposicao-do-banco-central-circular-3-978-art-66` — Guarda de documentos de PLD/FT à disposição do Banco Central (Circular 3.978, art. 66)
+- `guarda-de-registros-da-in-bcb-32-pix` — Guarda de registros da IN BCB 32 (Pix)
+- `guarda-de-registros-de-pld-ft-por-quem-nao-tem-regulador-coaf` — Guarda de registros de PLD/FT por quem não tem regulador (COAF)
+- `guarda-do-contrato-de-pld-ft-a-disposicao-do-banco-central-circular-3-978-art-66-1o` — Guarda do contrato de PLD/FT à disposição do Banco Central (Circular 3.978, art. 66, § 1º)
+- `guarda-do-dossie-de-operacao-suspeita-de-pld-ft-circular-3-978-art-67-iv` — Guarda do dossiê de operação suspeita de PLD/FT (Circular 3.978, art. 67, IV)
+- `guarda-dos-registros-de-operacoes-de-pld-ft-circular-3-978-art-67-iii` — Guarda dos registros de operações de PLD/FT (Circular 3.978, art. 67, III)
+- `instrucao-normativa-bcb-32-2020` — Instrução Normativa BCB 32/2020
+- `lei-10-406-2002-codigo-civil` — Lei 10.406/2002 (Código Civil)
+- `lei-5-172-1966-codigo-tributario-nacional` — Lei 5.172/1966 (Código Tributário Nacional)
+- `lei-8-078-1990-codigo-de-defesa-do-consumidor` — Lei 8.078/1990 (Código de Defesa do Consumidor)
+- `manual-operacional-do-dict` — Manual Operacional do DICT
+- `prazo-de-decadencia-e-prescricao-do-credito-tributario` — Prazo de decadência e prescrição do crédito tributário
+- `prazo-de-prescricao-por-fato-do-produto-ou-do-servico` — Prazo de prescrição por fato do produto ou do serviço
+- `prazo-geral-de-prescricao-civil` — Prazo geral de prescrição civil
+- `registro-das-operacoes-de-tratamento-de-dados-pessoais` — Registro das operações de tratamento de dados pessoais
+- `registro-de-incidente-de-seguranca-com-dados-pessoais` — Registro de incidente de segurança com dados pessoais
+- `resolucao-bcb-119-2021` — Resolução BCB 119/2021
+- `resolucao-cd-anpd-15-2024` — Resolução CD/ANPD 15/2024
+- `resolucao-coaf-36-2021` — Resolução COAF 36/2021
+
+### Ferramentas e contrato
+
+- As ferramentas, os campos e os predicados continuam os mesmos; nada quebra cliente.
+- Entram os prazos de guarda de registros como conceitos consultáveis, um por obrigação, com sujeito obrigado, prazo e termo inicial na definição, ligados à norma por `exige`. As normas de prescrição e decadência (CTN, Código Civil, CDC) entram como referência de prazo, ligadas por `define`.
+
+### Como atualizar
+
+O servidor remoto responde com o dado novo depois da publicação, sem ação do cliente. Quem guarda respostas chama `list_changes` com `since=2026-12-02`. Quem usa o pacote local atualiza com `uvx anka-ontologia-mercado@latest` quando a versão `2026.12.3` estiver no PyPI.
+
 ## v2026.12.2 — 2026-12-02
 
 ### Versão e data
