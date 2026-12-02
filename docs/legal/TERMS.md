@@ -1,4 +1,4 @@
-versão: 1.0 · vigência: a partir da publicação do primeiro release
+versão: 1.1 · vigência: a partir de 2026-12-02
 
 # Termos de Uso da Anka Ontologia de Mercado
 
