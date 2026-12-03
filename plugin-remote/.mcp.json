@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "anka-ontologia-mercado": {
+      "type": "http",
+      "url": "https://ontologia.ankatech.com.br/mcp"
+    }
+  }
+}

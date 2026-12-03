@@ -1,4 +1,4 @@
-versão: 1.2 · vigência: a partir de 2026-12-02
+versão: 1.3 · vigência: a partir de 2026-12-02
 
 # Política de Privacidade da Anka Ontologia de Mercado
 
@@ -40,11 +40,11 @@ O servidor não usa cookies, rastreadores nem ferramentas de análise de terceir
 
 O registro de acesso só é entregue a terceiros por ordem judicial.
 
-Para propor correções à base, a equipe da Anka exporta o feedback e o termo não achado para uma análise interna. A cópia exportada e as propostas que saem dela podem conter o texto enviado e são apagadas em até 90 dias depois da exportação. Elas ficam em ferramentas internas da Anka, entre elas o gestor de tarefas Linear, nos Estados Unidos, e não identificam quem enviou, porque o registro não tem esse dado.
+Para propor correções à base, a equipe da Anka lê todo dia um resumo do feedback e dos termos não achados. Uma rotina automática gera o resumo e o guarda num repositório privado da Anka no GitHub. A parte do resumo que pode conter o texto enviado é apagada pela própria rotina quando o resumo completa 90 dias; depois disso ficam só a data e as contagens. Se a equipe exportar o feedback à mão, a cópia e as propostas que saem dela são apagadas em até 90 dias depois da exportação. Essas cópias não identificam quem enviou, porque o registro não tem esse dado.
 
 ## 4. Onde os dados ficam
 
-Os registros ficam na Amazon Web Services (AWS), na região us-east-1, nos Estados Unidos. O registro de acesso fica num armazenamento separado e privado, na mesma região, numa conta da AWS da Anka. As cópias de análise da seção 3 ficam também no Linear, nos Estados Unidos. AWS e Linear tratam os dados como operadoras da Anka. Isso é uma transferência internacional de dados.
+Os registros ficam na Amazon Web Services (AWS), na região us-east-1, nos Estados Unidos. O registro de acesso fica num armazenamento separado e privado, na mesma região, numa conta da AWS da Anka. Os resumos da seção 3 ficam no GitHub, num repositório privado da Anka. O GitHub guarda e processa dados nos Estados Unidos e em outros países onde ele opera. AWS e GitHub tratam os dados como operadoras da Anka. Isso é uma transferência internacional de dados.
 
 ## 5. Seus direitos
 

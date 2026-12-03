@@ -1,0 +1,17 @@
+{
+  "name": "anka-ontologia-mercado-remote",
+  "displayName": "Anka Ontologia de Mercado",
+  "description": "Connects Claude to the hosted Anka Ontologia de Mercado MCP server and adds a skill for Brazilian financial market concepts, relations and sources.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anka Tech"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/Anka-Tech/anka-ontologia-mercado",
+  "repository": "https://github.com/Anka-Tech/anka-ontologia-mercado",
+  "documentationUrl": "https://github.com/Anka-Tech/anka-ontologia-mercado",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/Anka-Tech/anka-ontologia-mercado/blob/main/docs/legal/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/Anka-Tech/anka-ontologia-mercado/blob/main/docs/legal/TERMS.md",
+  "supportUrl": "https://github.com/Anka-Tech/anka-ontologia-mercado/issues"
+}
