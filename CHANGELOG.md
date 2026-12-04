@@ -2,6 +2,80 @@
 
 Uma entrada por release, a mais nova no topo. O mesmo texto vai ao GitHub Release da tag. Seção sem mudança não aparece.
 
+## v2026.12.4 — 2026-12-04
+
+### Versão e data
+
+Versão: `v2026.12.4`
+
+Data: 2026-12-04
+
+### Dado
+
+Total no dado: 847 conceitos, 2.262 relações, 18 mapeamentos, 53 predicados, 8 esquemas.
+
+Mudanças neste release:
+
+- `concept_added`: 14
+- `concept_changed`: 27
+- `relation_added`: 24
+
+**Conceitos adicionados**
+
+- `comunicado-conjunto-oncd-nsa-e-cisa-sobre-capacidades-criptograficas-2026-12-02` — Comunicado conjunto ONCD, NSA e CISA sobre capacidades criptográficas (2026-12-02)
+- `criptografia` — Criptografia
+- `criptografia-pos-quantica` — Criptografia pós-quântica
+- `declaracao-conjunta-de-empresas-de-tecnologia-sobre-a-transicao-para-criptografia-pos-quantica-2026-12-02` — Declaração conjunta de empresas de tecnologia sobre a transição para criptografia pós-quântica (2026-12-02)
+- `executive-order-14412-estados-unidos` — Executive Order 14412 (Estados Unidos)
+- `fips-203` — FIPS 203
+- `fips-204` — FIPS 204
+- `fips-205` — FIPS 205
+- `instrucao-normativa-iti-35-2026` — Instrução Normativa ITI 35/2026
+- `iti-instituto-nacional-de-tecnologia-da-informacao` — ITI (Instituto Nacional de Tecnologia da Informação)
+- `nist-ir-8547` — NIST IR 8547
+- `nist-national-institute-of-standards-and-technology` — NIST (National Institute of Standards and Technology)
+- `olinda` — Olinda
+- `sgs-sistema-gerenciador-de-series-temporais` — SGS (Sistema Gerenciador de Séries Temporais)
+
+**Conceitos alterados**
+
+- `abnt-associacao-brasileira-de-normas-tecnicas` — ABNT (Associação Brasileira de Normas Técnicas)
+- `acreditacao-de-organismo-de-certificacao` — Acreditação de organismo de certificação
+- `certificacao-de-sistema-de-gestao` — Certificação de sistema de gestão
+- `certificado-icp-brasil` — Certificado ICP-Brasil
+- `cgcre-coordenacao-geral-de-acreditacao-do-inmetro` — Cgcre (Coordenação Geral de Acreditação do Inmetro)
+- `circular-susep-637-2021` — Circular SUSEP 637/2021
+- `iec-international-electrotechnical-commission` — IEC (International Electrotechnical Commission)
+- `iso-22300-2025` — ISO 22300:2025
+- `iso-22301-2019` — ISO 22301:2019
+- `iso-22301-2019-amd-1-2024` — ISO 22301:2019/Amd 1:2024
+- `iso-22313-2020` — ISO 22313:2020
+- `iso-31000-2018` — ISO 31000:2018
+- `iso-iec-20000-1-2018` — ISO/IEC 20000-1:2018
+- `iso-iec-27000-2026` — ISO/IEC 27000:2026
+- `iso-iec-27001-2022` — ISO/IEC 27001:2022
+- `iso-iec-27001-2022-amd-1-2024` — ISO/IEC 27001:2022/Amd 1:2024
+- `iso-iec-27002-2022` — ISO/IEC 27002:2022
+- `iso-iec-27005-2022` — ISO/IEC 27005:2022
+- `iso-iec-27017-2026` — ISO/IEC 27017:2026
+- `iso-iec-27018-2025` — ISO/IEC 27018:2025
+- `iso-iec-27031-2025` — ISO/IEC 27031:2025
+- `iso-iec-27035-gestao-de-incidentes-de-seguranca-da-informacao` — ISO/IEC 27035 (gestão de incidentes de segurança da informação)
+- `iso-iec-27701-2025` — ISO/IEC 27701:2025
+- `iso-international-organization-for-standardization` — ISO (International Organization for Standardization)
+- `norma-de-requisitos-e-norma-de-diretriz-tipo-a-e-tipo-b` — Norma de requisitos e norma de diretriz (Tipo A e Tipo B)
+- `open-finance` — Open Finance
+- `ptax` — PTAX
+
+### Ferramentas e contrato
+
+- As ferramentas, os campos e os predicados continuam os mesmos; nada quebra cliente.
+- Entra o tema criptografia: o conceito geral e o de criptografia pós-quântica, o ITI e o NIST, a IN ITI 35/2026, os padrões FIPS 203, 204 e 205, o NIST IR 8547, a Executive Order 14412 e dois comunicados de 2026-12-02. Entram também o SGS e o Olinda, sistemas de dados do Banco Central. A PTAX ganha definição e fontes revistas, e as normas ISO e IEC de gestão têm fontes, confiança e data de verificação revistas.
+
+### Como atualizar
+
+O servidor remoto responde com o dado novo depois da publicação, sem ação do cliente. Quem guarda respostas chama `list_changes` com `since=2026-12-03`. Quem usa o pacote local atualiza com `uvx anka-ontologia-mercado@latest` quando a versão `2026.12.4` estiver no PyPI.
+
 ## v2026.12.3 — 2026-12-03
 
 ### Versão e data
