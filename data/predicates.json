@@ -137,6 +137,20 @@
     ]
   },
   {
+    "description": "O item só exerce a atividade depois de credenciado pela entidade que o regulador autorizou a credenciar; a entidade não o supervisiona.",
+    "domain": [
+      "participantes",
+      "segmentos"
+    ],
+    "family": "Regulação",
+    "inverse": "credencia",
+    "name": "credenciado_por",
+    "range": [
+      "participantes",
+      "reguladores-e-normas"
+    ]
+  },
+  {
     "description": "O alvo guarda o ativo do instrumento, o lugar onde ele fica custodiado.",
     "domain": [
       "instrumentos"

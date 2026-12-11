@@ -2,6 +2,470 @@
 
 Uma entrada por release, a mais nova no topo. O mesmo texto vai ao GitHub Release da tag. Seção sem mudança não aparece.
 
+## v2026.12.12 — 2026-12-12
+
+### Versão e data
+
+Versão: `v2026.12.12`
+
+Data: 2026-12-12
+
+### Dado
+
+Total no dado: 950 conceitos, 2.569 relações, 18 mapeamentos, 54 predicados, 8 esquemas.
+
+Mudanças neste release:
+
+- `concept_added`: 39
+- `concept_changed`: 33
+- `relation_added`: 111
+- `relation_changed`: 3
+- `relation_removed`: 1
+
+**Conceitos adicionados**
+
+- `adyen` — Adyen
+- `celcoin` — Celcoin
+- `cielo` — Cielo
+- `circular-bcb-3-970-2019` — Circular BCB 3.970/2019
+- `credenciadoras-e-subcredenciadoras` — Credenciadoras e Subcredenciadoras
+- `dock` — Dock
+- `elo` — Elo
+- `emissores-de-instrumentos-de-pagamento` — Emissores de instrumentos de pagamento
+- `getnet` — Getnet
+- `iniciadores-e-gateways-de-pagamento` — Iniciadores e gateways de pagamento
+- `instituidores-de-arranjo-bandeiras` — Instituidores de arranjo (bandeiras)
+- `mastercard` — Mastercard
+- `matera` — Matera
+- `mercado-pago` — Mercado Pago
+- `pagbank` — PagBank
+- `pismo` — Pismo
+- `rede` — Rede
+- `resolucao-bcb-142-2021` — Resolução BCB 142/2021
+- `resolucao-bcb-256-2022` — Resolução BCB 256/2022
+- `resolucao-bcb-343-2023` — Resolução BCB 343/2023
+- `resolucao-bcb-515-2025` — Resolução BCB 515/2025
+- `resolucao-bcb-524-2025` — Resolução BCB 524/2025
+- `resolucao-bcb-530-2025` — Resolução BCB 530/2025
+- `resolucao-bcb-541-2025` — Resolução BCB 541/2025
+- `resolucao-bcb-554-2026` — Resolução BCB 554/2026
+- `resolucao-bcb-565-2026` — Resolução BCB 565/2026
+- `resolucao-bcb-566-2026` — Resolução BCB 566/2026
+- `resolucao-bcb-584-2026` — Resolução BCB 584/2026
+- `resolucao-bcb-595-2026` — Resolução BCB 595/2026
+- `resolucao-bcb-596-2026` — Resolução BCB 596/2026
+- `resolucao-bcb-597-2026` — Resolução BCB 597/2026
+- `resolucao-bcb-603-2026` — Resolução BCB 603/2026
+- `resolucao-bcb-610-2026` — Resolução BCB 610/2026
+- `resolucao-bcb-617-2026` — Resolução BCB 617/2026
+- `resolucao-cmn-4-753-2019` — Resolução CMN 4.753/2019
+- `stone` — Stone
+- `swap-swap-meios-de-pagamentos` — Swap (Swap Meios de Pagamentos)
+- `visa` — Visa
+- `zoop` — Zoop
+
+**Conceitos alterados**
+
+- `aai-assessor-de-investimentos` — AAI — Assessor de Investimentos
+- `assertiva` — Assertiva
+- `banco-banco-digital` — Banco / Banco Digital / IP
+- `banco-comercial` — Banco Comercial
+- `britech-corretora` — BRITech (corretora)
+- `britech-fidc` — BRITech (FIDC)
+- `britech-wealth` — BRITech (Wealth)
+- `change` — Change
+- `consultor-de-valores-mobiliarios` — Consultor de Valores Mobiliários
+- `conta-de-pagamento` — Conta de Pagamento
+- `credenciador` — Credenciador
+- `datasite` — Datasite
+- `domicilio-bancario` — Domicílio bancário
+- `escritorio-vinculado-ao-btg-pactual` — Escritório vinculado ao BTG Pactual
+- `gestora-de-fundos-alternativos` — Gestora de Fundos Alternativos
+- `gorila-investimentos` — Gorila Investimentos
+- `inoa` — Inoa
+- `kyriba` — Kyriba
+- `liquidacao-centralizada` — Liquidação centralizada
+- `marketplace-na-cadeia-de-pagamento` — Marketplace na cadeia de pagamento
+- `neurotech` — Neurotech
+- `nuclea-cip` — Núclea (CIP)
+- `qescritural-quicksoft` — Qescritural (QuickSoft)
+- `resolucao-bcb-277-2022` — Resolução BCB 277/2022
+- `s-p-capital-iq` — S&P Capital IQ
+- `sap-treasury-and-risk-management` — SAP Treasury and Risk Management
+- `sistema-cambio` — Sistema Câmbio
+- `snc-resolve` — SNC Resolve
+- `soter-senior-sistemas` — Soter (Sênior Sistemas)
+- `split-payment` — Split payment
+- `tryd-pro` — Tryd Pro
+- `usuario-final-recebedor` — Usuário final recebedor
+- `wba-software` — WBA Software
+
+### Ferramentas e contrato
+
+- As ferramentas e os campos continuam os mesmos; nada quebra cliente. Entra um predicado, `credenciado_por` (inversa `credencia`), na família Regulação: o item só exerce a atividade depois de credenciado pela entidade que o regulador autorizou a credenciar. A relação do assessor de investimentos com a ANCORD passa de `autorregulado_por` para ele.
+- O segmento `banco-banco-digital` passa a se chamar Banco / Banco Digital / IP, com o mesmo id, e ganha quatro subcategorias de pagamentos: credenciadoras e subcredenciadoras, emissores de instrumentos de pagamento, instituidores de arranjo (bandeiras) e iniciadores e gateways de pagamento.
+- Entram dez participantes de pagamentos (Cielo, Rede, Getnet, Stone, PagBank, Adyen, Mercado Pago, Visa, Mastercard e Elo) e seis plataformas de software (Dock, Pismo, Zoop, Matera, Celcoin e Swap). O papel de cada participante vem do texto da própria empresa ou da relação de arranjos do Banco Central; as fichas de software são `unverified`.
+- Entram dezenove normas de pagamentos do Banco Central e do CMN: catorze de 2025 e 2026 e cinco normas-base anteriores. As resoluções BCB 565, 566 e 603 trazem `valid_from` em 2027-07-01 e as 584 e 610 em 2027-01-01: estão publicadas e ainda não produzem efeito. A 617 fica sem `valid_from`, porque o prazo dela conta de um ato futuro do Banco Central. A Resolução BCB 277/2022 passa a `amended`.
+- Marketplace na cadeia de pagamento e Usuário final recebedor ganham definição de fonte oficial e passam a `verified`. Entram rótulos de mercado para a busca: Adquirência e Maquininha em Credenciador, SLC em Liquidação centralizada, Trava bancária em Domicílio bancário, Conta pré-paga em Conta de pagamento e Split em Split payment.
+- Dezenove conceitos de sistemas e participantes que estavam sem definição voltam a ter uma.
+
+### Esquema e regras
+
+Regras: de 3 para 4. Frase de definição marcada como pesquisa da Anka sai sozinha do texto público; antes a definição inteira saía.
+
+### Como atualizar
+
+O servidor remoto responde com o dado novo depois da publicação, sem ação do cliente. Quem guarda respostas chama `list_changes` com `since=2026-12-11`. Quem usa o pacote local atualiza com `uvx anka-ontologia-mercado@latest` quando a versão `2026.12.12` estiver no PyPI.
+
+## v2026.12.11 — 2026-12-11
+
+### Versão e data
+
+Versão: `v2026.12.11`
+
+Data: 2026-12-11
+
+### Dado
+
+Total no dado: 911 conceitos, 2.459 relações, 18 mapeamentos, 53 predicados, 8 esquemas.
+
+Mudanças neste release:
+
+- `concept_added`: 64
+- `concept_changed`: 247
+- `relation_added`: 215
+- `relation_changed`: 210
+- `relation_removed`: 18
+- `mapping_changed`: 3
+
+**Conceitos adicionados**
+
+- `agenda-de-recebiveis` — Agenda de recebíveis
+- `antecipacao-de-recebiveis` — Antecipação de recebíveis
+- `arranjo-de-pagamento` — Arranjo de pagamento
+- `boletador-validador-do-arquivo-de-posicao-5-0` — Boletador/Validador do Arquivo de Posição 5.0
+- `certificado-de-deposito-de-acoes` — Certificado de Depósito de Ações
+- `chargeback` — Chargeback
+- `conta-bolsao` — Conta-bolsão
+- `decreto-12-955-2026` — Decreto 12.955/2026
+- `depositario-central` — Depositário Central
+- `domicilio-bancario` — Domicílio bancário
+- `emissor-de-instrumento-de-pagamento-pos-pago` — Emissor de instrumento de pagamento pós-pago
+- `emissor-de-moeda-eletronica` — Emissor de moeda eletrônica
+- `fundo-referenciado` — Fundo Referenciado
+- `gateway-de-pagamento` — Gateway de pagamento
+- `instituidor-de-arranjo-de-pagamento` — Instituidor de arranjo de pagamento
+- `instrumento-de-pagamento` — Instrumento de pagamento
+- `lei-12-865-2013` — Lei 12.865/2013
+- `lei-complementar-214-2025` — Lei Complementar 214/2025
+- `liquidacao-centralizada` — Liquidação centralizada
+- `marketplace-na-cadeia-de-pagamento` — Marketplace na cadeia de pagamento
+- `med-mecanismo-especial-de-devolucao` — MED (Mecanismo Especial de Devolução)
+- `moeda-eletronica` — Moeda eletrônica
+- `negociacao-de-alta-frequencia-hft` — Negociação de Alta Frequência (HFT)
+- `pci-dss` — PCI DSS
+- `pix-automatico` — Pix Automático
+- `programa-de-integridade` — Programa de Integridade
+- `psti-provedor-de-servicos-de-tecnologia-da-informacao` — PSTI (Provedor de Serviços de Tecnologia da Informação)
+- `recolhimento-pelo-adquirente` — Recolhimento pelo adquirente
+- `resolucao-bcb-103-2021` — Resolução BCB 103/2021
+- `resolucao-bcb-246-2022` — Resolução BCB 246/2022
+- `resolucao-bcb-304-2023` — Resolução BCB 304/2023
+- `resolucao-bcb-402-2024` — Resolução BCB 402/2024
+- `resolucao-bcb-494-2025` — Resolução BCB 494/2025
+- `resolucao-bcb-495-2025` — Resolução BCB 495/2025
+- `resolucao-bcb-496-2025` — Resolução BCB 496/2025
+- `resolucao-bcb-497-2025` — Resolução BCB 497/2025
+- `resolucao-bcb-498-2025` — Resolução BCB 498/2025
+- `resolucao-bcb-501-2025` — Resolução BCB 501/2025
+- `resolucao-bcb-506-2025` — Resolução BCB 506/2025
+- `resolucao-bcb-514-2025` — Resolução BCB 514/2025
+- `resolucao-bcb-517-2025` — Resolução BCB 517/2025
+- `resolucao-bcb-518-2025` — Resolução BCB 518/2025
+- `resolucao-bcb-522-2025` — Resolução BCB 522/2025
+- `resolucao-bcb-559-2026` — Resolução BCB 559/2026
+- `resolucao-bcb-561-2026` — Resolução BCB 561/2026
+- `resolucao-bcb-562-2026` — Resolução BCB 562/2026
+- `resolucao-bcb-569-2026` — Resolução BCB 569/2026
+- `resolucao-bcb-587-2026` — Resolução BCB 587/2026
+- `resolucao-bcb-590-2026` — Resolução BCB 590/2026
+- `resolucao-bcb-613-2026` — Resolução BCB 613/2026
+- `resolucao-bcb-80-2021` — Resolução BCB 80/2021
+- `resolucao-bcb-81-2021` — Resolução BCB 81/2021
+- `resolucao-bcb-96-2021` — Resolução BCB 96/2021
+- `resolucao-cmn-5-261-2025` — Resolução CMN 5.261/2025
+- `resolucao-cmn-5-320-2026` — Resolução CMN 5.320/2026
+- `resolucao-conjunta-14-2025` — Resolução Conjunta 14/2025
+- `resolucao-conjunta-21-2026` — Resolução Conjunta 21/2026
+- `rsfn-rede-do-sistema-financeiro-nacional` — RSFN (Rede do Sistema Financeiro Nacional)
+- `split-payment` — Split payment
+- `subcredenciador` — Subcredenciador
+- `tarifa-de-intercambio` — Tarifa de intercâmbio
+- `taxa-de-desconto-mdr` — Taxa de desconto (MDR)
+- `unidade-de-recebivel` — Unidade de recebível
+- `usuario-final-recebedor` — Usuário final recebedor
+
+**Conceitos alterados**
+
+- `aai-assessor-de-investimentos` — AAI — Assessor de Investimentos
+- `ability-wm-ability-invest` — Ability WM / Ability Invest
+- `acoes-ordinarias-preferenciais-e-units` — Ações Ordinárias, Preferenciais e Units
+- `addepar` — Addepar
+- `administradora-de-fundos` — Administradora de Fundos
+- `administradora-de-fundos-agente-fiduciario` — Administradora de Fundos / Agente Fiduciário
+- `agente-fiduciario` — Agente Fiduciário
+- `aging` — Aging
+- `alm-asset-liability-management` — ALM — Asset Liability Management
+- `anbima` — ANBIMA
+- `api-da-administradora` — API da administradora
+- `apis-do-open-finance` — APIs do Open Finance
+- `arquivo-da-administradora` — Arquivo da administradora
+- `arquivo-de-posicao-anbima-xml` — Arquivo de Posição ANBIMA (XML)
+- `assertiva` — Assertiva
+- `asset-management-de-banco` — Asset Management de Banco
+- `banco` — Banco
+- `banco-banco-digital` — Banco / Banco Digital
+- `banco-daycoval` — Banco Daycoval
+- `banco-de-cambio` — Banco de Câmbio
+- `banco-digital` — Banco Digital
+- `banco-sistemico` — Banco Sistêmico
+- `beneficiario-de-previdencia` — Beneficiário de Previdência
+- `bexs-plataforma-white-label-de-cambio` — Bexs (plataforma white-label de câmbio)
+- `black101` — Black101
+- `bloomberg-terminal` — Bloomberg Terminal
+- `blue-chips` — Blue Chips
+- `britech-atla-pas` — BRITech (Atla-PAS)
+- `britech-corretora` — BRITech (corretora)
+- `britech-fidc` — BRITech (FIDC)
+- `britech-wealth` — BRITech (Wealth)
+- `canal-de-dados-da-administradora` — Canal de dados da administradora
+- `capital-protegido` — Capital Protegido
+- `carta` — Carta
+- `casa-de-cambio-capital-proprio` — Casa de Câmbio (capital próprio)
+- `casa-de-cambio-corretora-de-cambio` — Casa de Câmbio / Corretora de Câmbio
+- `cedro-technologies` — Cedro Technologies
+- `cerc` — CERC
+- `certificado-icp-brasil` — Certificado ICP-Brasil
+- `change` — Change
+- `circuit-breaker` — Circuit Breaker
+- `circular-bcb-3-978-2020` — Circular BCB 3.978/2020
+- `circular-susep-621-2021` — Circular SUSEP 621/2021
+- `circular-susep-667-2022` — Circular SUSEP 667/2022
+- `codigo-anbima-de-administracao-de-recursos-de-terceiros` — Código ANBIMA de Administração de Recursos de Terceiros
+- `coe` — COE
+- `come-cotas` — Come-Cotas
+- `compensacao` — Compensação
+- `conciliacao` — Conciliação
+- `conglomerado-prudencial` — Conglomerado prudencial
+- `consorcio` — Consórcio
+- `consorcio-de-eletroeletronicos` — Consórcio de Eletroeletrônicos
+- `consorcio-de-imoveis` — Consórcio de Imóveis
+- `consorcio-de-servicos` — Consórcio de Serviços
+- `consorcio-de-veiculos` — Consórcio de Veículos
+- `consultoria-especializada` — Consultoria Especializada
+- `consyst` — Consyst
+- `conta-corrente` — Conta Corrente
+- `corban` — Corban
+- `corporate-venture-capital-cvc` — Corporate Venture Capital (CVC)
+- `correspondente-cambial` — Correspondente Cambial
+- `corretora-de-cambio` — Corretora de Câmbio
+- `corretora-de-seguros` — Corretora de Seguros
+- `corretora-de-valores-ctvm` — Corretora de Valores (CTVM)
+- `corretora-dtvm` — Corretora / DTVM
+- `corretora-internacional` — Corretora Internacional
+- `credenciador` — Credenciador
+- `credito-consignado` — Crédito Consignado
+- `credito-especializado` — Crédito Especializado
+- `criptografia-pos-quantica` — Criptografia pós-quântica
+- `curva-de-juros` — Curva de Juros
+- `cvm` — CVM
+- `dashplan` — Dashplan
+- `datasite` — Datasite
+- `dcm-debt-capital-markets` — DCM — Debt Capital Markets
+- `dealogic` — Dealogic
+- `decisao-conjunta-bacen-cvm-17-2009` — Decisão Conjunta Bacen/CVM 17/2009
+- `declaracao-no-irpf` — Declaração no IRPF
+- `deflacao` — Deflação
+- `deliberacao-anbima-no-73-2016-diretrizes-para-provisionamento-de-fidc` — Deliberação ANBIMA nº 73/2016 (Diretrizes para Provisionamento de FIDC)
+- `dimensa-plataforma-de-fundos` — Dimensa (plataforma de fundos)
+- `direito-creditorio` — Direito Creditório
+- `distribuidor-de-cotas` — Distribuidor de cotas
+- `distribuidora-dtvm` — Distribuidora (DTVM)
+- `dolar-comercial` — Dólar Comercial
+- `dolar-turismo` — Dólar Turismo
+- `double-check` — Double Check
+- `duck-creek-technologies` — Duck Creek Technologies
+- `due-diligence` — Due Diligence
+- `ecm-equity-capital-markets` — ECM — Equity Capital Markets
+- `ecode-portal-de-custodia-do-daycoval` — ecode (portal de custódia do Daycoval)
+- `efeito-vagao` — Efeito Vagão
+- `emolumentos` — Emolumentos
+- `enquadramento` — Enquadramento
+- `entidade-de-investimento` — Entidade de investimento
+- `entidade-fechada-de-previdencia-complementar` — Entidade Fechada de Previdência Complementar
+- `entidade-registradora` — Entidade registradora
+- `escritorio-vinculado-a-xp` — Escritório vinculado à XP
+- `escritorio-vinculado-ao-btg-pactual` — Escritório vinculado ao BTG Pactual
+- `escriturador-segmentos` — Escriturador
+- `etf` — ETF
+- `family-office-wealth-consultoria-cvm` — Family Office / Wealth / Consultoria CVM
+- `fidc-instrumentos` — FIDC
+- `fidc-segmentos` — FIDC
+- `fintech-de-credito` — Fintech de Crédito
+- `finvest-digital` — Finvest Digital
+- `fromtis` — Fromtis
+- `fundo-de-acoes` — Fundo de Ações
+- `fundo-de-investimento` — Fundo de Investimento
+- `fundo-di` — Fundo DI
+- `fundos-de-previdencia` — Fundos de Previdência
+- `gestao-de-cambio-e-hedge-corporativo` — Gestão de Câmbio e Hedge Corporativo
+- `gestora` — Gestora
+- `gestora-asset-management` — Gestora / Asset Management
+- `gestora-de-fii` — Gestora de FII
+- `gestora-de-fundos-alternativos` — Gestora de Fundos Alternativos
+- `gestora-de-fundos-exclusivos-e-mandatos` — Gestora de Fundos Exclusivos e Mandatos
+- `gestora-independente` — Gestora Independente
+- `gorila-investimentos` — Gorila Investimentos
+- `gorilla-ai` — Gorilla AI
+- `grupo-economico` — Grupo econômico
+- `grupo-economico-oliveira-trust` — Grupo econômico Oliveira Trust
+- `guia-tecnico-anbima-de-melhores-praticas-para-metodologia-de-pdd-de-direitos-creditorios` — Guia Técnico ANBIMA de Melhores Práticas para Metodologia de PDD de Direitos Creditórios
+- `guidewire` — Guidewire
+- `igp-m` — IGP-M
+- `incorporadora` — Incorporadora
+- `informe-mensal-do-fidc` — Informe Mensal do FIDC
+- `infraestrutura-do-mercado-financeiro` — Infraestrutura do Mercado Financeiro
+- `inoa` — Inoa
+- `inpc` — INPC
+- `instituicao-de-pagamento` — Instituição de Pagamento
+- `instrucao-normativa-iti-35-2026` — Instrução Normativa ITI 35/2026
+- `insurtech` — InsurTech
+- `intralinks` — Intralinks
+- `investidor-anjo` — Investidor-Anjo
+- `investment-banking` — Investment Banking
+- `investtools-perform-it` — Investtools (Perform It)
+- `iso-20022` — ISO 20022
+- `jornada-de-uma-transacao` — Jornada de uma Transação
+- `kanastra-administracao-de-recursos` — Kanastra Administração de Recursos
+- `kanastra-plataforma-e-api` — Kanastra (plataforma e API)
+- `kyriba` — Kyriba
+- `lamina-do-fundo` — Lâmina do Fundo
+- `limine-trust-dtvm` — Limine Trust DTVM
+- `liquidacao` — Liquidação
+- `liquidez-de-mercado` — Liquidez de Mercado
+- `liquidez-do-fundo` — Liquidez do Fundo
+- `m-a-advisory` — M&A Advisory
+- `magnet-customer` — Magnet Customer
+- `marcacao-a-mercado` — Marcação a Mercado
+- `metatrader-5` — MetaTrader 5
+- `mri-software` — MRI Software
+- `multi-family-office` — Multi Family Office
+- `nelogica-profitchart-profit-pro` — Nelogica ProfitChart / Profit Pro
+- `neurotech` — Neurotech
+- `notas-estruturadas` — Notas Estruturadas
+- `nuclea-antiga-cip` — Núclea (antiga CIP)
+- `nuclea-cip` — Núclea (CIP)
+- `oliveira-trust-dtvm` — Oliveira Trust DTVM
+- `open-finance` — Open Finance
+- `operacao-de-exportacao` — Operação de Exportação
+- `operacao-de-importacao` — Operação de Importação
+- `pdd` — PDD
+- `pgbl` — PGBL
+- `planner-corretora-de-valores` — Planner Corretora de Valores
+- `plano-de-continuidade-de-negocios` — Plano de Continuidade de Negócios
+- `plataforma-de-controladoria-e-custodia-de-fundos` — Plataforma de controladoria e custódia de fundos
+- `plataforma-de-intermediacao-imobiliaria` — Plataforma de Intermediação Imobiliária
+- `plataforma-de-recebiveis-e-registradoras` — Plataforma de Recebíveis e Registradoras
+- `plataforma-de-remessa-internacional` — Plataforma de Remessa Internacional
+- `portal-da-administradora` — Portal da administradora
+- `portal-de-dados-abertos-da-cvm` — Portal de Dados Abertos da CVM
+- `portal-fidc-tech-intelligence` — Portal FIDC (Tech Intelligence)
+- `prestadores-do-fidc` — Prestadores do FIDC
+- `previdencia-complementar-aberta` — Previdência Complementar Aberta
+- `previdencia-privada` — Previdência Privada
+- `previdencia-social` — Previdência Social
+- `private-banking` — Private Banking
+- `private-capital` — Private Capital
+- `private-equity-pe` — Private Equity (PE)
+- `produtos-estruturados` — Produtos Estruturados
+- `project-finance` — Project Finance
+- `puma-trading-system-b3` — PUMA Trading System (B3)
+- `qescritural-quicksoft` — Qescritural (QuickSoft)
+- `qi-ctvm-antiga-singulare` — QI CTVM (antiga Singulare)
+- `qi-tech-plataforma-e-api-de-fundos` — QI Tech (plataforma e API de fundos)
+- `qore-dtvm` — QORE DTVM
+- `quantum-axis` — Quantum Axis
+- `real-estate` — Real Estate
+- `recebiveis-de-arranjo-de-pagamento` — Recebíveis de arranjo de pagamento
+- `reestruturacao-de-divida` — Reestruturação de Dívida
+- `regras-e-procedimentos-anbima-de-agrt-anexo-complementar-v-fidc` — Regras e Procedimentos ANBIMA de AGRT — Anexo Complementar V (FIDC)
+- `regulacao-financeira` — Regulação Financeira
+- `resolucao-bcb-1-2020-regulamento-do-pix` — Resolução BCB 1/2020 (Regulamento do Pix)
+- `resolucao-bcb-150-2021` — Resolução BCB 150/2021
+- `resolucao-bcb-264-2022` — Resolução BCB 264/2022
+- `resolucao-bcb-507-2025-manual-de-penalidades-do-pix` — Resolução BCB 507/2025 (Manual de Penalidades do Pix)
+- `resolucao-bcb-538-2025` — Resolução BCB 538/2025
+- `resolucao-bcb-85-2021` — Resolução BCB 85/2021
+- `resolucao-cmn-4-734-2019` — Resolução CMN 4.734/2019
+- `resolucao-cmn-4-893-2021` — Resolução CMN 4.893/2021
+- `resolucao-cnsp-382-2020` — Resolução CNSP 382/2020
+- `resolucao-cnsp-432-2021` — Resolução CNSP 432/2021
+- `resolucao-conjunta-6-2023` — Resolução Conjunta 6/2023
+- `resseguradora` — Resseguradora
+- `resseguro` — Resseguro
+- `s-p-capital-iq` — S&P Capital IQ
+- `sap-treasury-and-risk-management` — SAP Treasury and Risk Management
+- `securitizadora` — Securitizadora
+- `securitizadora-imobiliaria-cri` — Securitizadora Imobiliária (CRI)
+- `seguradora` — Seguradora
+- `seguradora-corretora-de-seguros` — Seguradora / Corretora de Seguros
+- `selic` — Selic
+- `sienge-softplan` — Sienge (Softplan)
+- `simcorp-dimension` — SimCorp Dimension
+- `sinacor-b3` — SINACOR (B3)
+- `single-family-office` — Single Family Office
+- `sinqia-fundos` — Sinqia Fundos
+- `sircon` — Sircon
+- `snc-resolve` — SNC Resolve
+- `soter-senior-sistemas` — Soter (Sênior Sistemas)
+- `split-c` — Split-C
+- `spread-bancario` — Spread Bancário
+- `suitability` — Suitability
+- `swap` — Swap
+- `tabela-progressiva` — Tabela Progressiva
+- `tabela-regressiva` — Tabela Regressiva
+- `taxa-de-cambio` — Taxa de Câmbio
+- `tesouraria-corporativa` — Tesouraria Corporativa
+- `tesouraria-de-grandes-corporacoes` — Tesouraria de Grandes Corporações
+- `tesouraria-de-medias-empresas` — Tesouraria de Médias Empresas
+- `tesouro-direto` — Tesouro Direto
+- `trading-algoritmico` — Trading Algorítmico
+- `travelex-confidence` — Travelex Confidence
+- `tributacao-da-previdencia` — Tributação da Previdência
+- `tributacao-de-acoes` — Tributação de Ações
+- `tributacao-de-fundos` — Tributação de Fundos
+- `unisistemas` — UniSistemas
+- `venture-capital-vc` — Venture Capital (VC)
+- `vgbl` — VGBL
+- `vortx-dtvm` — Vórtx DTVM
+- `vortx-one` — Vórtx ONE
+- `vrs-vortx` — VRS (Vórtx)
+- `wba-software` — WBA Software
+- `wealth-management` — Wealth Management
+- `wnt-capital-dtvm` — WNT Capital DTVM
+- `yardi-voyager` — Yardi Voyager
+
+### Ferramentas e contrato
+
+- As ferramentas, os campos e os predicados continuam os mesmos; nada quebra cliente.
+- Entra o vocabulário de instituições de pagamento. Subcredenciador vira conceito próprio, com os rótulos Subadquirente, Subadquirência, Subcredenciadora e Facilitador de pagamentos, e o rótulo Subadquirente sai de Credenciador. Entram arranjo de pagamento, instituidor de arranjo (rótulo Bandeira), liquidação centralizada, emissores, moeda eletrônica, agenda, unidade de recebível, antecipação, domicílio bancário, conta-bolsão, chargeback, taxa de desconto (MDR), tarifa de intercâmbio, split payment, PSTI, RSFN, MED e Pix Automático.
+- Entram a Lei 12.865/2013, a Lei Complementar 214/2025, o Decreto 12.955/2026, o PCI DSS e as normas do Banco Central e do CMN de 2025 e 2026 sobre autorização, capital mínimo, Pix, conta-bolsão e registro de recebíveis. Instituição de Pagamento e Recebíveis de arranjo de pagamento têm definição nova.
+- Muitas fichas que já existiam ganham fonte oficial com data e passam a `verified`. Sete conceitos de sistemas e participantes ficam sem definição neste release, porque o texto que tinham não vinha de fonte oficial: `britech-corretora`, `britech-fidc`, `escritorio-vinculado-ao-btg-pactual`, `gestora-de-fundos-alternativos`, `qescritural-quicksoft`, `soter-senior-sistemas` e `wba-software`.
+
+### Como atualizar
+
+O servidor remoto responde com o dado novo depois da publicação, sem ação do cliente. Quem guarda respostas chama `list_changes` com `since=2026-12-04`. Quem usa o pacote local atualiza com `uvx anka-ontologia-mercado@latest` quando a versão `2026.12.11` estiver no PyPI.
+
 ## v2026.12.4 — 2026-12-04
 
 ### Versão e data
