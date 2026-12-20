@@ -1,13 +1,13 @@
 {
   "counts": {
-    "concepts": 950,
+    "concepts": 952,
     "mappings": 18,
     "predicates": 54,
-    "relations": 2569,
+    "relations": 2580,
     "schemes": 8
   },
   "credit": "Anka Ontologia de Mercado",
-  "data_version": "2026-12-12",
+  "data_version": "2026-12-20",
   "license": "CC BY 4.0",
   "rules_version": "4",
   "schema_version": "1.2.0"

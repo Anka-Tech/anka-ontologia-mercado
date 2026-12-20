@@ -2,6 +2,52 @@
 
 Uma entrada por release, a mais nova no topo. O mesmo texto vai ao GitHub Release da tag. Seção sem mudança não aparece.
 
+## v2026.12.20 — 2026-12-20
+
+### Versão e data
+
+Versão: `v2026.12.20`
+
+Data: 2026-12-20
+
+### Dado
+
+Total no dado: 952 conceitos, 2.580 relações, 18 mapeamentos, 54 predicados, 8 esquemas.
+
+Mudanças neste release:
+
+- `concept_added`: 2
+- `concept_changed`: 8
+- `relation_added`: 11
+
+**Conceitos adicionados**
+
+- `resolucao-bcb-547-2026` — Resolução BCB 547/2026
+- `teste-de-intrusao` — Teste de intrusão
+
+**Conceitos alterados**
+
+- `banco-daycoval` — Banco Daycoval
+- `kyriba` — Kyriba
+- `limine-trust-dtvm` — Limine Trust DTVM
+- `planner-corretora-de-valores` — Planner Corretora de Valores
+- `resolucao-bcb-498-2025` — Resolução BCB 498/2025
+- `resolucao-bcb-538-2025` — Resolução BCB 538/2025
+- `resolucao-cmn-5-274-2025` — Resolução CMN 5.274/2025
+- `vortx-dtvm` — Vórtx DTVM
+
+### Ferramentas e contrato
+
+- As ferramentas e os campos continuam os mesmos; nada quebra cliente.
+- Corrige as normas de segurança cibernética apontadas na [issue 1](https://github.com/Anka-Tech/anka-ontologia-mercado/issues/1). A definição das resoluções CMN 5.274/2025 e BCB 538/2025 passa a cobrir os controles mínimos da política de segurança cibernética, o teste de intrusão anual e independente, a rastreabilidade com trilhas de auditoria, o desenvolvimento por terceiros, os requisitos de quem se comunica pela RSFN e o serviço de comunicação na RSFN como serviço relevante. A da BCB 498/2025 passa a citar a certificação de segurança da informação, a auditoria independente anual e os testes de intrusão do PSTI.
+- Entra a Resolução BCB 547/2026, que altera a 498: a certificação deixa de admitir asseguração independente como alternativa, o Banco Central pode pedir relatório de asseguração razoável e a comprovação anual dos requisitos é revogada.
+- Entra o conceito Teste de intrusão, com os rótulos pentest, teste de invasão e teste de penetração, exigido pelas resoluções CMN 4.893/2021, BCB 85/2021 e BCB 498/2025. A 498 passa a exigir também Certificação de sistema de gestão.
+- Seguem ainda fontes novas para Banco Daycoval, Limine Trust DTVM, Planner e Vórtx DTVM, a definição completa da Kyriba e cinco relações `usa_sistema` dessas instituições.
+
+### Como atualizar
+
+O servidor remoto responde com o dado novo depois da publicação, sem ação do cliente. Quem guarda respostas chama `list_changes` com `since=2026-12-12`. Quem usa o pacote local atualiza com `uvx anka-ontologia-mercado@latest` quando a versão `2026.12.20` estiver no PyPI.
+
 ## v2026.12.12 — 2026-12-12
 
 ### Versão e data
