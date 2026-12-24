@@ -2,6 +2,672 @@
 
 Uma entrada por release, a mais nova no topo. O mesmo texto vai ao GitHub Release da tag. Seção sem mudança não aparece.
 
+## v2026.12.24 — 2026-12-24
+
+### Versão e data
+
+Versão: `v2026.12.24`
+
+Data: 2026-12-24
+
+### Dado
+
+Total no dado: 1.450 conceitos, 4.038 relações, 18 mapeamentos, 54 predicados, 8 esquemas.
+
+Mudanças neste release:
+
+- `concept_added`: 498
+- `concept_changed`: 121
+- `concept_retired`: 4
+- `relation_added`: 1561
+- `relation_changed`: 38
+- `relation_removed`: 103
+
+**Conceitos adicionados**
+
+- `4um-dtvm` — 4UM DTVM
+- `aawz` — AAWZ
+- `aawz-hub` — AAWZ Hub
+- `ability` — Ability
+- `accesstage` — Accesstage
+- `accesstage-empresa` — Accesstage (empresa)
+- `actual-dtvm` — Actual DTVM
+- `addepar-inc` — Addepar, Inc.
+- `administradora-de-operacoes-de-protecao-patrimonial-mutualista` — Administradora de Operações de Proteção Patrimonial Mutualista
+- `advent-portfolio-exchange-apx` — Advent Portfolio Exchange (APX)
+- `ae-broadcast` — AE Broadcast
+- `afa-banestes` — AFA (Banestes)
+- `agencia-estado` — Agência Estado
+- `agger` — Agger
+- `agger-aggilizador` — Agger (Aggilizador)
+- `allvue-systems` — Allvue Systems
+- `altinvest-gestao-e-administracao-de-recursos` — Altinvest Gestão e Administração de Recursos
+- `api-de-fundos-vert` — API de Fundos (Vert)
+- `api-de-relatorios-de-cotas-bny-mellon` — API de relatórios de cotas (BNY Mellon)
+- `api-publica-vortx-portal-do-desenvolvedor` — API Pública Vórtx (Portal do Desenvolvedor)
+- `apis-da-id-portal-do-desenvolvedor` — APIs da ID (Portal do Desenvolvedor)
+- `apis-de-cessao-e-estoque-vert` — APIs de cessão e estoque (Vert)
+- `apis-do-bradesco` — APIs do Bradesco
+- `apis-fidc-btg-pactual-empresas` — APIs FIDC (BTG Pactual Empresas)
+- `assertiva-empresa` — Assertiva (empresa)
+- `atg-flowa-mtb-oms` — ATG / Flowa (MTB OMS)
+- `ativa-investimentos-ctcv` — Ativa Investimentos CTCV
+- `autbank` — Autbank
+- `autbank-empresa` — Autbank (empresa)
+- `avenue` — Avenue
+- `azumi-dtvm` — Azumi DTVM
+- `back-office-de-corretora` — Back office de corretora
+- `banco-alfa-de-investimento` — Banco Alfa de Investimento
+- `banco-b3` — Banco B3
+- `banco-bnp-paribas-brasil` — Banco BNP Paribas Brasil
+- `banco-citibank` — Banco Citibank
+- `banco-de-brasilia-brb` — Banco de Brasília (BRB)
+- `banco-fator` — Banco Fator
+- `banco-finaxis` — Banco Finaxis
+- `banco-santander-s-a` — Banco Santander S.A.
+- `banestes` — Banestes
+- `banestes-dtvm` — Banestes DTVM
+- `banrisul` — Banrisul
+- `banrisul-corretora-de-valores` — Banrisul Corretora de Valores
+- `banvox-dtvm` — Banvox DTVM
+- `banyan-software` — Banyan Software
+- `base-de-dados-regulatoria` — Base de dados regulatória
+- `base-de-transacoes-e-rankings-de-m-a` — Base de transações e rankings de M&A
+- `base-dtvm` — Base DTVM
+- `basement` — Basement
+- `basement-empresa` — Basement (empresa)
+- `bdcu-catalise` — BDCU (Catálise)
+- `big-data-solucoes-em-tecnologia-de-informatica` — Big Data Soluções em Tecnologia de Informática
+- `bigdatacorp` — BigDataCorp
+- `biro-de-credito` — Birô de crédito
+- `black101-empresa` — Black101 (empresa)
+- `blackrock` — BlackRock
+- `bloomberg-aim` — Bloomberg AIM
+- `bloomberg-finance-l-p` — Bloomberg Finance L.P.
+- `bluedeck` — Bluedeck
+- `bmp-infra-de-credito-e-baas` — BMP (infra de crédito e BaaS)
+- `bmp-sociedade-de-credito-ao-microempreendedor-e-a-empresa-de-pequeno-porte` — BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte
+- `bmp-sociedade-de-credito-direto` — BMP Sociedade de Crédito Direto
+- `boa-vista-servicos` — Boa Vista Serviços
+- `br-capital-dtvm` — BR-Capital DTVM
+- `brb-dtvm` — BRB DTVM
+- `brokertools-inoa` — BrokerTools (Inoa)
+- `btg-pactual-fund-services-portal-e-api` — BTG Pactual Fund Services (Portal e API)
+- `btg-pactual-parceiros-app` — BTG Pactual Parceiros (app)
+- `caixa-fundos-oliveira-trust` — Caixa Fundos (Oliveira Trust)
+- `calculadora-de-imposto-de-renda-de-investimentos` — Calculadora de imposto de renda de investimentos
+- `camara-de-cambio-b3` — Câmara de Câmbio B3
+- `cambio-evertec-ex-sinqia` — Câmbio (Evertec, ex-Sinqia)
+- `carta-inc` — Carta, Inc.
+- `carteira-advisor` — Carteira Advisor
+- `carteira-advisor-ltda` — Carteira Advisor Ltda.
+- `catalise-dtvm-antiga-falcon-dtvm` — Catálise DTVM (antiga Falcon DTVM)
+- `cbsf-dtvm-antiga-reag-trust-dtvm` — CBSF DTVM (antiga Reag Trust DTVM)
+- `ccs-cadastro-de-clientes-do-sfn` — CCS — Cadastro de Clientes do SFN
+- `cedro-technologies-empresa` — Cedro Technologies (empresa)
+- `cel-credit-celcoin` — cel_credit (Celcoin)
+- `celcoin-empresa` — Celcoin (empresa)
+- `circular-susep-612-2020` — Circular SUSEP 612/2020
+- `circular-susep-648-2021` — Circular SUSEP 648/2021
+- `circular-susep-710-2024` — Circular SUSEP 710/2024
+- `citreus-servicos-fiduciarios` — Citreus Serviços Fiduciários
+- `cma` — CMA
+- `cma-oms-eoms` — CMA OMS / EOMS
+- `cobexpress` — CobExpress
+- `codigo-anbima-de-distribuicao-de-produtos-de-investimento` — Código ANBIMA de Distribuição de Produtos de Investimento
+- `codigo-anbima-de-ofertas-publicas` — Código ANBIMA de Ofertas Públicas
+- `coinvalores-ccvm` — Coinvalores CCVM
+- `comdinheiro` — Comdinheiro
+- `compliasset` — Compliasset
+- `compliasset-empresa` — Compliasset (empresa)
+- `confidata` — Confidata
+- `confidata-empresa` — Confidata (empresa)
+- `conglomerado-prudencial-banco-b3` — Conglomerado prudencial Banco B3
+- `conglomerado-prudencial-banestes` — Conglomerado prudencial Banestes
+- `conglomerado-prudencial-banrisul` — Conglomerado prudencial Banrisul
+- `conglomerado-prudencial-baru-scfi` — Conglomerado prudencial Baru SCFI
+- `conglomerado-prudencial-bmp` — Conglomerado prudencial BMP
+- `conglomerado-prudencial-bnp-paribas` — Conglomerado prudencial BNP Paribas
+- `conglomerado-prudencial-brb` — Conglomerado prudencial BRB
+- `conglomerado-prudencial-citibank` — Conglomerado prudencial Citibank
+- `conglomerado-prudencial-dock-ip` — Conglomerado prudencial Dock IP
+- `conglomerado-prudencial-finaxis` — Conglomerado prudencial Finaxis
+- `conglomerado-prudencial-kanastra-financeira-cfi` — Conglomerado prudencial Kanastra Financeira CFI
+- `conglomerado-prudencial-mercado-bitcoin` — Conglomerado prudencial Mercado Bitcoin
+- `conglomerado-prudencial-mercantil-do-brasil` — Conglomerado prudencial Mercantil do Brasil
+- `conglomerado-prudencial-parana-banco` — Conglomerado prudencial Paraná Banco
+- `conglomerado-prudencial-srm-ip` — Conglomerado prudencial SRM IP
+- `conglomerado-prudencial-stark-scd` — Conglomerado prudencial Stark SCD
+- `conglomerado-prudencial-terra-investimentos` — Conglomerado prudencial Terra Investimentos
+- `conglomerado-prudencial-ubs-brasil` — Conglomerado prudencial UBS (Brasil)
+- `consignet` — Consignet
+- `consolidador-de-carteiras` — Consolidador de carteiras
+- `core-de-seguros` — Core de seguros
+- `corretagem-facil` — Corretagem Fácil
+- `corretagemfacil-empresa` — CorretagemFácil (empresa)
+- `corretora-de-resseguro` — Corretora de Resseguro
+- `corretora-geral-de-valores-e-cambio` — Corretora Geral de Valores e Câmbio
+- `coupa` — Coupa
+- `coupa-software` — Coupa Software
+- `crdc` — CRDC
+- `credito-e-captacao-bancaria` — Crédito e Captação Bancária
+- `crm` — CRM
+- `csd-br` — CSD BR
+- `cub-servicos-de-tecnologia-ltda` — CUB Serviços de Tecnologia Ltda.
+- `cv-construtor-de-vendas` — CV - Construtor de Vendas
+- `cv-crm` — CV CRM
+- `cv-invest-dtvm` — CV Invest DTVM
+- `dados-cadastrais-e-judiciais-enriquecimento` — Dados cadastrais e judiciais (enriquecimento)
+- `dados-e-motor-de-decisao-de-credito` — Dados e motor de decisão de crédito
+- `dashplan-empresa` — Dashplan (empresa)
+- `dataprev` — Dataprev
+- `datasite-empresa` — Datasite (empresa)
+- `db1-group` — DB1 Group
+- `dda-sistema-de-distribuicao-de-ativos-b3` — DDA — Sistema de Distribuição de Ativos (B3)
+- `decreto-lei-261-1967` — Decreto-Lei 261/1967
+- `deutsche-borse-group` — Deutsche Börse Group
+- `dillon-dtvm` — Dillon DTVM
+- `direct-data` — Direct Data
+- `dock-empresa` — Dock (empresa)
+- `double-check-empresa` — Double Check (empresa)
+- `duck-creek-technologies-empresa` — Duck Creek Technologies (empresa)
+- `e-consignado-inss` — e-Consignado INSS
+- `e-service-planner-corretora-de-valores` — E-service (Planner Corretora de Valores)
+- `ebury` — Ebury
+- `ebury-bank` — Ebury Bank
+- `economatica` — Economatica
+- `economatica-empresa` — Economatica (empresa)
+- `economatica-s-a-antiga-tc` — Economatica S.A. (antiga TC)
+- `econsig` — eConsig
+- `econsig-tecnologia-ltda` — eConsig Tecnologia Ltda.
+- `efront` — eFront
+- `egea-tecnologia-da-informacao` — EGEA Tecnologia da Informação
+- `eleva-cloud` — Eleva Cloud
+- `elevai` — ElevAI
+- `elite-ccvm` — Elite CCVM
+- `ente-consignante` — Ente consignante
+- `equifax` — Equifax
+- `equifax-boavista` — Equifax BoaVista
+- `erp-de-construcao-e-incorporacao` — ERP de construção e incorporação
+- `erp-mega-senior` — ERP Mega (Senior)
+- `escrituracao-it4finance` — Escrituração IT4Finance
+- `everysk` — Everysk
+- `everysk-empresa` — Everysk (empresa)
+- `exchange-informatica` — Exchange Informática
+- `experian` — Experian
+- `fidd-administracao-de-recursos` — FIDD Administração de Recursos
+- `fidd-dtvm` — FIDD DTVM
+- `finanblue` — Finanblue
+- `finanblue-empresa` — Finanblue (empresa)
+- `finaxis-ctvm` — Finaxis CTVM
+- `finnet` — Finnet
+- `finnet-empresa` — Finnet (empresa)
+- `fip-susep` — FIP/Susep
+- `fis` — FIS
+- `fis-private-capital-suite` — FIS Private Capital Suite
+- `flow-finance` — Flow Finance
+- `flowa-technologies` — Flowa Technologies
+- `fromtis-servicos-de-tecnologia` — Fromtis Serviços de Tecnologia
+- `fundos21-balcao-b3` — Fundos21 (Balcão B3)
+- `fx55` — FX55
+- `galgo-sistemas-de-informacoes` — Galgo Sistemas de Informações
+- `genial-institucional-cctvm` — Genial Institucional CCTVM
+- `gestao-de-cap-table-e-participacoes-societarias` — Gestão de cap table e participações societárias
+- `gestao-de-margem-consignavel-serpro` — Gestão de Margem Consignável (Serpro)
+- `gestora-de-inteligencia-de-credito-quod` — Gestora de Inteligência de Crédito (Quod)
+- `globaltec` — Globaltec
+- `glossario-anbima` — Glossário ANBIMA
+- `gorila-empresa` — Gorila (empresa)
+- `grafeno-pagamentos` — Grafeno Pagamentos
+- `grafeno-vortx` — Grafeno (Vórtx)
+- `grana-capital` — Grana Capital
+- `grana-capital-tecnologia-em-investimentos-ltda` — Grana Capital Tecnologia em Investimentos Ltda.
+- `green-alternative-investments-dtvm` — Green Alternative Investments DTVM
+- `grupo-economico-actual` — Grupo econômico Actual
+- `grupo-economico-asset-bank` — Grupo econômico Asset Bank
+- `grupo-economico-ativa` — Grupo econômico Ativa
+- `grupo-economico-b3` — Grupo econômico B3
+- `grupo-economico-banestes` — Grupo econômico Banestes
+- `grupo-economico-banrisul` — Grupo econômico Banrisul
+- `grupo-economico-banvox` — Grupo econômico Banvox
+- `grupo-economico-bnp-paribas` — Grupo econômico BNP Paribas
+- `grupo-economico-br-capital` — Grupo econômico BR-Capital
+- `grupo-economico-brb` — Grupo econômico BRB
+- `grupo-economico-buriti` — Grupo econômico Buriti
+- `grupo-economico-catalise` — Grupo econômico Catálise
+- `grupo-economico-citibank` — Grupo econômico Citibank
+- `grupo-economico-cvpar` — Grupo econômico CVPAR
+- `grupo-economico-dillon` — Grupo econômico Dillon
+- `grupo-economico-fator` — Grupo econômico Fator
+- `grupo-economico-fidd` — Grupo econômico FIDD
+- `grupo-economico-finaxis` — Grupo econômico Finaxis
+- `grupo-economico-finvest` — Grupo econômico Finvest
+- `grupo-economico-geral-investimentos` — Grupo econômico Geral Investimentos
+- `grupo-economico-green-alternative-investments` — Grupo econômico Green Alternative Investments
+- `grupo-economico-hedge-investments` — Grupo econômico Hedge Investments
+- `grupo-economico-id-bekoach` — Grupo econômico ID (Bekoach)
+- `grupo-economico-id-partners` — Grupo econômico ID Partners
+- `grupo-economico-integral` — Grupo econômico Integral
+- `grupo-economico-lions-trust` — Grupo econômico Lions Trust
+- `grupo-economico-master` — Grupo econômico Master
+- `grupo-economico-merito` — Grupo econômico Mérito
+- `grupo-economico-ourinvest` — Grupo econômico Ourinvest
+- `grupo-economico-reag` — Grupo econômico Reag
+- `grupo-economico-rio-bravo` — Grupo econômico Rio Bravo
+- `grupo-economico-sefer` — Grupo econômico Sefer
+- `grupo-economico-sicoob` — Grupo econômico Sicoob
+- `grupo-economico-sulamerica` — Grupo econômico SulAmérica
+- `grupo-economico-terra-investimentos` — Grupo econômico Terra Investimentos
+- `grupo-economico-tmf` — Grupo econômico TMF
+- `grupo-economico-ubs-brasil` — Grupo econômico UBS (Brasil)
+- `grupo-economico-warren` — Grupo econômico Warren
+- `grupo-it-quality` — Grupo IT Quality
+- `grupo-stefanini` — Grupo Stefanini
+- `guidewire-software-inc` — Guidewire Software, Inc.
+- `hedge-investments-dtvm` — Hedge Investments DTVM
+- `hemera-dtvm` — Hemera DTVM
+- `hermes-hemera` — HERMES (Hemera)
+- `hub-anbima` — Hub ANBIMA
+- `hub-de-integracoes-hemera` — HUB de Integrações (Hemera)
+- `hub-de-troca-de-informacoes-entre-instituicoes` — Hub de troca de informações entre instituições
+- `hub-fundos-rtm` — Hub Fundos (RTM)
+- `hub-xp` — Hub XP
+- `i4pro` — i4pro
+- `i4pro-erp` — i4pro ERP
+- `ibracor` — IBRACOR
+- `id-ctvm-id-corretora` — ID CTVM (ID Corretora)
+- `id-gestora-e-administradora-de-recursos` — ID Gestora e Administradora de Recursos
+- `imercado-b3` — iMercado (B3)
+- `infraestrutura-de-credito-e-banking-as-a-service` — Infraestrutura de crédito e Banking as a Service
+- `inoa-sistemas` — Inoa Sistemas
+- `instrucao-cvm-579-2016` — Instrução CVM 579/2016
+- `instrucao-normativa-pres-inss-138-2022` — Instrução Normativa PRES/INSS 138/2022
+- `intapp` — Intapp
+- `integral-access-dtvm` — Integral Access DTVM
+- `inter-dtvm` — Inter DTVM
+- `intra-investimentos-dtvm-antiga-intrader` — Intra Investimentos DTVM (antiga Intrader)
+- `investtools` — Investtools
+- `ion-analytics` — ION Analytics
+- `iservice-itau-unibanco` — iService (Itaú Unibanco)
+- `it4finance` — IT4Finance
+- `itau-unibanco-holding-s-a` — Itaú Unibanco Holding S.A.
+- `itaucustodia-passivo-de-fundos` — Itaucustodia (passivo de fundos)
+- `ivt-hub-investtools` — IVT Hub (Investtools)
+- `jcot-dimensa` — JCOT (Dimensa)
+- `judit` — JUDIT
+- `judit-tecnologia-da-informacao` — Judit Tecnologia da Informação
+- `kinvo-tecnologia-da-informacao-ltda` — Kinvo Tecnologia da Informação Ltda.
+- `kommo` — Kommo
+- `kommo-qsoft-llc` — Kommo (QSOFT LLC)
+- `kyriba-empresa` — Kyriba (empresa)
+- `lastro-rdv-dtvm` — Lastro RDV DTVM
+- `lei-14-286-2021` — Lei 14.286/2021
+- `lei-15-040-2024` — Lei 15.040/2024
+- `lei-15-588-2026` — Lei 15.588/2026
+- `lei-4-594-1964` — Lei 4.594/1964
+- `lei-6-766-1979` — Lei 6.766/1979
+- `lei-complementar-126-2007` — Lei Complementar 126/2007
+- `lei-complementar-213-2025` — Lei Complementar 213/2025
+- `line-b3` — LiNe (B3)
+- `lions-trust-dtvm` — Lions Trust DTVM
+- `lote45` — LOTE45
+- `lote45-empresa` — LOTE45 (empresa)
+- `luz-engenharia-financeira` — Luz Engenharia Financeira
+- `magnet-customer-empresa` — Magnet Customer (empresa)
+- `maps-centaurus` — MAPS Centaurus
+- `maps-pricing` — MAPS Pricing
+- `maravi` — Maravi
+- `master-s-a-cctvm` — Master S/A CCTVM
+- `matera-empresa` — Matera (empresa)
+- `mc-minicom` — MC Minicom
+- `mda-modulo-de-distribuicao-de-ativos` — MDA — Módulo de Distribuição de Ativos
+- `mdl-trust-servicos-fiduciarios` — MDL Trust Serviços Fiduciários
+- `mercado-bitcoin-ctvm` — Mercado Bitcoin CTVM
+- `mercantil-do-brasil-distribuidora` — Mercantil do Brasil Distribuidora
+- `mergermarket` — Mergermarket
+- `merito-dtvm` — Mérito DTVM
+- `metaquotes` — MetaQuotes
+- `meu-vista` — Meu Vista
+- `mitra-luz-engenharia-financeira` — Mitra (Luz Engenharia Financeira)
+- `monetar-dtvm-conglomerado-terra` — Monetar DTVM (Conglomerado Terra)
+- `monitor-de-recebiveis-b3` — Monitor de Recebíveis (B3)
+- `monitoramento-de-recebiveis-e-sacados` — Monitoramento de recebíveis e sacados
+- `moshe` — Moshe
+- `moshe-empresa` — Moshe (empresa)
+- `motor-de-decisao-de-credito` — Motor de decisão de crédito
+- `mr-educacao-tecnologia-ltda` — MR Educação & Tecnologia Ltda.
+- `mri-software-llc` — MRI Software LLC
+- `mubadala-capital` — Mubadala Capital
+- `multicalculo-de-seguros` — Multicálculo de seguros
+- `mycapital` — Mycapital
+- `mycapital-controle-de-investimentos-ltda` — Mycapital Controle de Investimentos Ltda.
+- `myprofit-empresa` — myProfit (empresa)
+- `nelogica` — Nelogica
+- `neoconsig` — Neoconsig
+- `neoconsig-tecnologia-s-a` — Neoconsig Tecnologia S/A
+- `neolink-bnp-paribas` — NeoLink (BNP Paribas)
+- `neoway` — Neoway
+- `neoway-tecnologia-integrada-assessoria-e-negocios` — Neoway Tecnologia Integrada, Assessoria e Negócios
+- `neurotech-tecnologia-da-informacao` — Neurotech Tecnologia da Informação
+- `newcon` — NewCon
+- `nexxera` — Nexxera
+- `nexxera-empresa` — Nexxera (empresa)
+- `nexxus` — Nexxus
+- `nexxus-sistemas` — Nexxus Sistemas
+- `nome-balcao-b3` — NoMe (Balcão B3)
+- `nova-futura-ctvm` — Nova Futura CTVM
+- `octo-octo-oliveira-trust` — OCTO / OCTO+ (Oliveira Trust)
+- `one-agger-e-quiver` — ONE (Agger e Quiver)
+- `oslo-capital-dtvm` — Oslo Capital DTVM
+- `ouribank-antigo-banco-ourinvest` — Ouribank (antigo Banco Ourinvest)
+- `phibra` — Phibra
+- `phibra-suite` — Phibra Suite
+- `phoenix-bny` — Phoenix (BNY)
+- `pismo-empresa` — Pismo (empresa)
+- `plataforma-centralizada-de-recebiveis-pcr` — Plataforma Centralizada de Recebíveis (PCR)
+- `plataforma-credito-do-trabalhador` — Plataforma Crédito do Trabalhador
+- `plataforma-de-assinatura-eletronica` — Plataforma de assinatura eletrônica
+- `plataforma-de-dados-de-mercado-e-analise` — Plataforma de dados de mercado e análise
+- `plataforma-de-gestao-de-recebiveis-imobiliarios` — Plataforma de gestão de recebíveis imobiliários
+- `plataforma-de-grc-e-compliance-regulatorio` — Plataforma de GRC e compliance regulatório
+- `plataforma-finvest` — Plataforma Finvest
+- `plataforma-imobiliaria-gestao-de-recebiveis-b3` — Plataforma Imobiliária – Gestão de Recebíveis (B3)
+- `plataforma-vadu` — Plataforma Vadu
+- `pms-it4finance` — PMS (IT4Finance)
+- `portal-corporativo-citi` — Portal Corporativo (Citi)
+- `portal-de-clientes-nova-futura` — Portal de Clientes (Nova Futura)
+- `portal-de-fundos-finaxis` — Portal de Fundos Finaxis
+- `portal-do-consultor-id` — Portal do Consultor (ID)
+- `portal-do-investidor-bny` — Portal do Investidor (BNY)
+- `portal-do-investidor-fidd` — Portal do Investidor (FIDD)
+- `portal-do-investidor-finaxis` — Portal do Investidor (Finaxis)
+- `portal-do-investidor-hedge` — Portal do Investidor (Hedge)
+- `portal-do-investidor-merito` — Portal do Investidor (Mérito)
+- `portal-do-parceiro-da-corretora` — Portal do parceiro da corretora
+- `portal-gestor-id` — Portal Gestor (ID)
+- `portal-idsf` — Portal IDSF
+- `portal-ot-oliveira-trust` — Portal OT (Oliveira Trust)
+- `qcertifica-quick-soft` — Qcertifica (Quick Soft)
+- `qgestora-quick-soft` — Qgestora (Quick Soft)
+- `qi-dtvm-incorporada-pela-qi-ctvm` — QI DTVM (incorporada pela QI CTVM)
+- `qi-tech-laas-e-baas` — QI Tech (LaaS e BaaS)
+- `qprof-quick-soft` — Qprof (Quick Soft)
+- `quantum-finance` — Quantum Finance
+- `quick-soft` — Quick Soft
+- `quiver` — Quiver
+- `quod` — Quod
+- `rd-station` — RD Station
+- `regras-e-procedimentos-anbima-de-agrt` — Regras e Procedimentos ANBIMA de AGRT
+- `regras-e-procedimentos-de-certificacao` — Regras e Procedimentos de Certificação
+- `regras-e-procedimentos-de-deveres-basicos` — Regras e Procedimentos de Deveres Básicos
+- `resolucao-bcb-278-2022` — Resolução BCB 278/2022
+- `resolucao-cmn-5-037-2022` — Resolução CMN 5.037/2022
+- `resolucao-cmn-5-046-2022` — Resolução CMN 5.046/2022
+- `resolucao-cnsp-233-2011` — Resolução CNSP 233/2011
+- `resolucao-cnsp-249-2012` — Resolução CNSP 249/2012
+- `resolucao-cnsp-381-2020` — Resolução CNSP 381/2020
+- `resolucao-cnsp-383-2020` — Resolução CNSP 383/2020
+- `resolucao-cnsp-491-2026` — Resolução CNSP 491/2026
+- `resolucao-cnsp-492-2026` — Resolução CNSP 492/2026
+- `resolucao-cvm-161-2022` — Resolução CVM 161/2022
+- `retorno-pro` — Retorno Pro
+- `revar` — ReVar
+- `rgbtec` — RGBtec
+- `rio-bravo-investimentos-dtvm` — Rio Bravo Investimentos DTVM
+- `rji-ctvm` — RJI CTVM
+- `s-p-global` — S&P Global
+- `s3-caceis-brasil-dtvm` — S3 CACEIS Brasil DTVM
+- `sac-dimensa` — SAC (Dimensa)
+- `safra-invest-para-assessores` — Safra Invest: para assessores
+- `safra-servicos-de-administracao-fiduciaria` — Safra Serviços de Administração Fiduciária
+- `salesforce` — Salesforce
+- `sap-se` — SAP SE
+- `sce-credito` — SCE-Crédito
+- `scp-controle-de-passivo-btg` — SCP, controle de passivo (BTG)
+- `sefer-investimentos-dtvm-antiga-indigo` — Sefer Investimentos DTVM (antiga Indigo)
+- `segfy` — Segfy
+- `segfy-tecnologia-s-a` — Segfy Tecnologia S/A
+- `seguro-link` — Seguro Link
+- `segurolink-empresa` — SeguroLink (empresa)
+- `sencon` — Sencon
+- `senior-sistemas` — Senior Sistemas
+- `serasa-experian` — Serasa Experian
+- `serasa-experian-solucoes-de-credito` — Serasa Experian (soluções de crédito)
+- `serpro` — Serpro
+- `sftp-hemera` — SFTP (Hemera)
+- `sftp-vortx` — SFTP (Vórtx)
+- `sgf-sistema-de-gestao-de-fundos` — SGF — Sistema de Gestão de Fundos
+- `sian` — SIAN
+- `siat-banco-cooperativo-sicredi` — SIAT (Banco Cooperativo Sicredi)
+- `sicoob-dtvm` — Sicoob DTVM
+- `siloc-nuclea` — Siloc (Núclea)
+- `simcorp` — SimCorp
+- `sinqia` — Sinqia
+- `sinqia-drive` — Sinqia Drive
+- `sinqia-portal-de-clientes` — Sinqia Portal de Clientes
+- `sistema-de-administracao-de-consorcios` — Sistema de administração de consórcios
+- `sistema-de-cadastro-onboarding-e-suitability` — Sistema de cadastro, onboarding e suitability
+- `sistema-de-cambio` — Sistema de câmbio
+- `sistema-de-comissoes-e-gestao-do-escritorio-de-assessoria` — Sistema de comissões e gestão do escritório de assessoria
+- `sistema-de-controle-de-passivo-e-escrituracao-de-cotas` — Sistema de controle de passivo e escrituração de cotas
+- `sistema-de-gestao-de-corretora-de-seguros` — Sistema de gestão de corretora de seguros
+- `sistema-de-gestao-de-fidc-securitizadora-e-factoring` — Sistema de gestão de FIDC, securitizadora e factoring
+- `sistema-de-gestao-de-margem-consignavel` — Sistema de gestão de margem consignável
+- `sistema-de-gestao-e-roteamento-de-ordens-oms-ems` — Sistema de gestão e roteamento de ordens (OMS/EMS)
+- `sistema-de-risco-e-enquadramento-de-carteiras` — Sistema de risco e enquadramento de carteiras
+- `sistema-sre-cvm` — Sistema SRE (CVM)
+- `sisweb-agger` — Sisweb (Agger)
+- `sita-ccvm` — Sita CCVM
+- `site-intrag-fundos-valor-da-cota-e-documentos` — Site Intrag (fundos, valor da cota e documentos)
+- `sma-bny-mellon` — SMA (BNY Mellon)
+- `smart-apex` — SMART (Apex)
+- `smartbrain` — Smartbrain
+- `smartbrain-empresa` — Smartbrain (empresa)
+- `snc-resolve-empresa` — SNC Resolve (empresa)
+- `sociedade-de-capitalizacao` — Sociedade de Capitalização
+- `softplan` — Softplan
+- `spc-grafeno` — SPC Grafeno
+- `splitc-tecnologia-da-informacao-ltda` — SplitC Tecnologia da Informação Ltda.
+- `srm-dtvm` — SRM DTVM
+- `sro` — SRO
+- `ss-c-technologies` — SS&C Technologies
+- `sta-sistema-de-transferencia-de-arquivos` — STA — Sistema de Transferência de Arquivos
+- `starian` — Starian
+- `stark-bank-empresa` — Stark Bank (empresa)
+- `stark-infra` — Stark Infra
+- `stark-sociedade-de-credito-direto` — Stark Sociedade de Crédito Direto
+- `sul-america-investimentos-dtvm` — Sul América Investimentos DTVM
+- `tech-intelligence` — Tech Intelligence
+- `teleport` — Teleport
+- `terra-investimentos-dtvm` — Terra Investimentos DTVM
+- `tex` — TEx
+- `tivio-capital-dtvm-antiga-bv-dtvm` — Tivio Capital DTVM (antiga BV DTVM)
+- `tmf-brasil-servicos-de-administracao-de-fundos` — TMF Brasil Serviços de Administração de Fundos
+- `topaz` — Topaz
+- `topaz-financialcore` — Topaz FinancialCore
+- `totvs` — TOTVS
+- `totvs-construcao` — TOTVS Construção
+- `tractus-capital-investimentos` — Tractus Capital Investimentos
+- `transferhub-tecnologia-da-informacao-ltda` — Transferhub Tecnologia da Informação Ltda.
+- `trom` — TROM
+- `trustee-dtvm-antiga-planner-trustee` — Trustee DTVM (antiga Planner Trustee)
+- `ttr-data` — TTR Data
+- `uau-senior` — UAU (Senior)
+- `ubs-brasil-corretora-de-valores-antiga-credit-suisse-hedging-griffo` — UBS (Brasil) Corretora de Valores (antiga Credit Suisse Hedging-Griffo)
+- `unicad` — Unicad
+- `unisistemas-empresa` — UniSistemas (empresa)
+- `usaf-minicom` — uSAF (Minicom)
+- `vadu-empresa` — Vadu (empresa)
+- `valebroker-valemobi` — Valebroker (Valemobi)
+- `valemobi` — Valemobi
+- `van-bancaria` — VAN bancária
+- `veredas-fidd` — Veredas (FIDD)
+- `vert-dtvm` — Vert DTVM
+- `vertrau` — Vertrau
+- `vertrau-vehub-e-veflow` — Vertrau (VeHub e VeFlow)
+- `virtual-data-room` — Virtual data room
+- `virtual-software` — Virtual Software
+- `virtual-virtual-software` — Virtual (Virtual Software)
+- `visa-inc` — Visa Inc.
+- `vista-fintech` — Vista Fintech
+- `vortx-grafeno` — Vórtx Grafeno
+- `vortx-scd` — Vórtx SCD
+- `vx-pavarini-dtvm-grupo-vortx` — VX Pavarini DTVM (grupo Vórtx)
+- `vxcadastro-vortx` — VxCadastro (Vórtx)
+- `warren-cvmc` — Warren CVMC
+- `wba` — WBA
+- `wp-manager` — WP Manager
+- `wp-manager-empresa` — WP Manager (empresa)
+- `xp-dtvm` — XP DTVM
+- `ymf` — YMF
+- `zetrasoft` — Zetrasoft
+- `zheus-hemera` — ZHEUS (Hemera)
+- `zuvinova` — Zuvinova
+
+**Conceitos alterados**
+
+- `aai-assessor-de-investimentos` — AAI — Assessor de Investimentos
+- `ability-wm-ability-invest` — Ability Invest
+- `administradora-de-fundos-agente-fiduciario` — Administradora de Fundos / Agente Fiduciário
+- `advent-geneva` — Advent Geneva
+- `amplis` — Amplis
+- `apex-dtvm` — Apex DTVM
+- `apex-fund-holding-ltda` — Apex Fund Holding Ltda.
+- `apex-group-dtvm-antiga-brl-trust-dtvm` — Apex Group DTVM (antiga BRL Trust DTVM)
+- `apex-group-investimentos` — Apex Group Investimentos
+- `api-da-administradora` — API da administradora
+- `arquivo-da-administradora` — Arquivo da administradora
+- `arquivo-de-posicao-anbima-xml` — Arquivo de Posição ANBIMA (XML)
+- `assertiva` — Assertiva
+- `b3` — B3
+- `banco-banco-digital` — Banco / Banco Digital / IP
+- `banco-bradesco-s-a` — Banco Bradesco S.A.
+- `banco-daycoval` — Banco Daycoval
+- `banco-j-safra` — Banco J. Safra
+- `banco-modal-s-a` — Banco Modal S.A.
+- `banco-santander-brasil` — Banco Santander (Brasil)
+- `bem-dtvm` — BEM DTVM
+- `bexs-plataforma-white-label-de-cambio` — Ebury Bank (plataforma white-label de câmbio)
+- `black101` — Black101
+- `bny-mellon-servicos-financeiros-dtvm` — BNY Mellon Serviços Financeiros DTVM
+- `britech` — BRITech
+- `britech-atla-pas` — BRITech Atlas
+- `britech-corretora` — BRITech (corretora)
+- `britech-wealth` — BRITech (Wealth)
+- `btg-pactual-servicos-financeiros-dtvm` — BTG Pactual Serviços Financeiros DTVM
+- `caixa-economica-federal` — Caixa Econômica Federal
+- `cedro-technologies` — Cedro Technologies
+- `cerc` — CERC
+- `change` — Change
+- `consultor-de-valores-mobiliarios` — Consultor de Valores Mobiliários
+- `corban` — Corban
+- `corretora-de-seguros` — Corretora de Seguros
+- `corretora-dtvm` — Corretora / DTVM
+- `cra` — CRA
+- `credito-especializado` — Crédito Especializado
+- `cri` — CRI
+- `crm-do-btg-pactual` — CRM do BTG Pactual
+- `crms-genericos-rd-station-e-kommo` — CRMs genéricos — RD Station e Kommo
+- `cub` — CUB
+- `cvmweb` — CVMWeb
+- `dealcloud` — DealCloud
+- `dimensa` — Dimensa
+- `dimensa-plataforma-de-fundos` — Dimensa (plataforma de fundos)
+- `dock` — Dock
+- `duck-creek-technologies` — Duck Creek Technologies
+- `entidade-registradora` — Entidade registradora
+- `evertec` — Evertec
+- `family-office-wealth-consultoria-cvm` — Family Office / Wealth / Consultoria CVM
+- `fidc-instrumentos` — FIDC
+- `fidc-segmentos` — FIDC
+- `finvest-digital` — Finvest DTVM
+- `fromtis` — Fromtis
+- `fundos-net` — Fundos.NET
+- `gestora-asset-management` — Gestora / Asset Management
+- `gorila-investimentos` — Gorila
+- `grupo-economico-kanastra` — Grupo econômico Kanastra
+- `guidewire` — Guidewire
+- `home-broker` — Home Broker
+- `imposto-de-renda` — Imposto de Renda
+- `inoa` — AlphaTools (Inoa)
+- `insurtech` — InsurTech
+- `intrag-dtvm` — Intrag DTVM
+- `investment-banking` — Investment Banking
+- `investtools-perform-it` — IVT Portfolio (ex-Perform It, Investtools)
+- `isencoes` — Isenções
+- `kanastra-plataforma-e-api` — Kanastra (plataforma e API)
+- `lca` — LCA
+- `lci` — LCI
+- `lei-11-033-2004` — Lei 11.033/2004
+- `lei-8-668-1993` — Lei 8.668/1993
+- `limine-trust-dtvm` — Limine Trust DTVM
+- `maps-pegasus` — MAPS Pegasus
+- `matera` — Matera
+- `neurotech` — Neurotech
+- `nuclea-antiga-cip` — Núclea (antiga CIP)
+- `oficio-circular-cvm-sse-snc-no-2-2024` — Ofício-Circular CVM/SSE/SNC nº 2/2024
+- `planner-corretora-de-valores` — Planner Corretora de Valores
+- `plataforma-de-controladoria-e-custodia-de-fundos` — Plataforma de controladoria e custódia de fundos
+- `portal-da-administradora` — Portal da administradora
+- `previdencia-complementar-aberta` — Previdência Complementar Aberta
+- `qescritural-quicksoft` — Qescritural (Quick Soft)
+- `qi-ctvm-antiga-singulare` — QI CTVM (antiga Singulare)
+- `qi-sociedade-de-credito-direto` — QI Sociedade de Crédito Direto
+- `qi-tech-plataforma-e-api-de-fundos` — QI Tech (plataforma e API de fundos)
+- `qore-dtvm` — QORE DTVM
+- `resolucao-cmn-2-907-2001` — Resolução CMN 2.907/2001
+- `resolucao-cmn-4-734-2019` — Resolução CMN 4.734/2019
+- `resseguradora` — Resseguradora
+- `rtm` — RTM
+- `safra-asset-ctvm` — Safra Asset CTVM
+- `safra-corretora-de-valores-e-cambio-ltda` — Safra Corretora de Valores e Câmbio Ltda.
+- `safra-dtvm` — Safra DTVM
+- `salesforce-xp` — Salesforce (XP)
+- `santander-dtvm` — Santander DTVM
+- `scr-sistema-de-informacoes-de-creditos` — SCR (Sistema de Informações de Créditos)
+- `seguradora` — Seguradora
+- `seguradora-corretora-de-seguros` — Seguradora / Corretora de Seguros
+- `sienge-softplan` — Sienge
+- `simcorp-dimension` — SimCorp Dimension
+- `sinqia-fundos` — Sinqia Fundos
+- `sistema-de-gestao-de-carteiras` — Sistema de Gestão de Carteiras
+- `soter-senior-sistemas` — Soter (Sênior Sistemas)
+- `split-c` — SplitC
+- `stone` — Stone
+- `tag` — TAG
+- `tesouraria-corporativa` — Tesouraria Corporativa
+- `treasury-management-system-tms` — Treasury Management System (TMS)
+- `tributacao-de-fiis` — Tributação de FIIs
+- `tributacao-de-renda-fixa` — Tributação de Renda Fixa
+- `tryd-pro` — Tryd Pro
+- `unisistemas` — UniCâmbio
+- `vortx-dtvm` — Vórtx DTVM
+- `vortx-one` — Vórtx ONE
+- `vrs-vortx` — VRS (Vórtx)
+- `wba-software` — WBA Software
+- `xp-investimentos-cctvm` — XP Investimentos CCTVM
+- `xp-servicos-financeiros-dtvm` — XP Serviços Financeiros DTVM
+
+**Conceitos retirados**
+
+- `britech-fidc` — BRITech (FIDC)
+- `gorilla-ai` — Gorilla AI
+- `nuclea-cip` — Núclea (CIP)
+- `plataforma-de-recebiveis-e-registradoras` — Plataforma de Recebíveis e Registradoras
+
+### Ferramentas e contrato
+
+- As ferramentas e os campos continuam os mesmos; nada quebra cliente.
+- Revisão das relações dos segmentos de mercado: que sistemas cada segmento usa, que normas o regulam, quem o supervisiona e que instituições fazem parte de cada grupo. Entram administradoras, custodiantes, fornecedores e os sistemas deles.
+- Quatro conceitos saem de uso e apontam o sucessor: `britech-fidc`, `gorilla-ai`, `nuclea-cip` e `plataforma-de-recebiveis-e-registradoras`. Os ids seguem respondendo com `include_history=true`.
+- LCI, LCA, CRI e CRA: a definição diz que a isenção de Imposto de Renda da pessoa física vale só para o título emitido e integralizado até 31/12/2026. Fora desse caso, a Lei 15.588/2026 cobra 5% na fonte, com efeitos a partir de 1º/1/2027.
+- FIDC: a definição diz que, desde 13/10/2026, a Resolução CMN 5.343/2026 proíbe aplicar, direta ou indiretamente, em crédito de ação judicial ou de arbitragem que ainda não seja definitivo.
+- Relação ou conceito sem fonte externa sai como `unsourced` ou `unverified`.
+
+### Como atualizar
+
+O servidor remoto responde com o dado novo depois da publicação, sem ação do cliente. Quem guarda respostas chama `list_changes` com `since=2026-12-20`; são mais de 2.300 mudanças, em páginas de até 100. Quem usa o pacote local atualiza com `uvx anka-ontologia-mercado@latest` quando a versão `2026.12.24` estiver no PyPI.
+
 ## v2026.12.20 — 2026-12-20
 
 ### Versão e data
